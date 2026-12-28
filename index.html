@@ -1,0 +1,994 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAQk0lEQVR4Xu1beXCU53n/vd+e2lPaQ9fqPhCHMLclG4Fjk2DsxE4NdgxxbJxx7cbTdOLxH50e02CTdjJ1O/Yf7kwzZJJpYxtwwIkxdUINBmIMASxIiQFZQiChe1fn3td3dJ53d2UQknZXEhin/c18I3273/E+v+d4n+d9nwX+j4NlK/9zimLw+2HQm8Hgz/bumwQzEPFDMZsR2sFYKJu3ZETAkxFlgRTDQ3Ef7on7vFViIJgHWRayedHNBQMYFI3ZNKo2Wzu1ZhyTVNi/28z+mO690xLwxKBSJwF/F7jSu3Hk1EnT8KlTCHR2QPT7oChKumffUjDGoDaZYCyvgG1VA+wNDWHLvPL9TIV/3Gljn041mCkJ2DKoPBEe9L3as/eX+Vd370LEPcBfwlQqgBHjdOvtQgIDSCGKAkWWoMgKdA4HSjd9C+Vbtowaim1/s9POdkxGwqQEPO5RXvS3drxyYfs21ciZZghabULwLxpJqyPrI2UklDA5FFmGHI3CWr8Y9du2I29J3bZdDrZ94tU3POHxEeXb/vNX3vjDiz8Qgh1XIOj1X7TYCUGTGmZqNQSNhpNAAqYDXZNTVIxlr72O3CV1z+92sp9ce891BGzxKrXhHu/xsy/8lXP07BmobgfhydEkCRVPbkX+PV/hBGgtZrT/dAf69r8HQadLxwEnwTJ/AVb827/7dGWOtb+0sXOpm66L5HIIP+zZu8c5eqb59hBeUSBFo2AaNbTWXNhXLYN1/iJo7fkItF8ChMwmIiLJe/ECOne+aVHC+NE2RRm/cfyfx4eUBYHOro1X397FfX7OQSYbj0OKRKCIYtrHy7EYN/PCr63HXf/5FgrX34/LP/sPxAN+BK5cRqCjA4JanfY545rW6dDzq70IXGrf0OrF8tTn409QMTw88sknBor2c2r6XPAYmEoNR+PdsNYvgufoUQQut0OWJO7P7BpNykSOLCNvxUrUPPc9brq9+/eh841fINR1FZGBAR7hiUhVBuafAr0jNjqC4RMnNNb6mk0Amum7BAGMIR7EPSOnTiai61yABI/FuDU5V69BxVNPw1Rdg6jHjdLHNnMT7nt/P4ZOnEB0ZAiMCVzj5tp5qH7mWTib1mLw449w6pmn4W9r5USpzWZ0v7MHaqMRqhlYKRNUGD59EmWbN68hN3iZMZkT8JwsGzwXvVXBzo7ZT3cpwfV6FNy3jgcvY0Ul3Ic/RMsrP0aoqwummloUbXgQ1c9+D7XPfx+ejz+C58NDcDStQcmfbYTvsxaceeH7oFhEfn6dRSoK4n7/dVaTKWgqD3Z3IeYdK+9EvgXAWMIC/DCIwWAuPRjCLCxAUfi0mX/fOlR+5ynoi4ox8MF/4/zL25AilwZBAnovnMeVn+2A7c4GFH/9ISz5539BxO3B+R+9BM/RIzxOTBqLKBmbqZUyBjEQgBgImeUwPicgTpm0LAuzTW8pyFU/+xcoffRb6H3vXXTteRuhnm4IKvV10xWZMzQaiKEQ3Ac/gPvDQzC4XIh5vYj7fNy82QxMPCMk8gkmsMQEkHkYzQA0R/e+t48LH+zq4oKqdFMnUhSYWDKQhfv7eSzKJrDNBeaWAEFAuL+PjyvbmeSLSrXnhAByHZ6aSjL3T5X65tQNNG3KsgJBJUBgAjnurJE1AVxQWYZEg5FkPgitRgOz1YyCogKEgiF0dXbz6zQaDYQMs7WpQJWdGE8kTs6yAhitJoz0DyHkDSIejfMagREhgsCJyTZAZkxALBrjwhoMBtgcNrhKXaiorkD1/FpU1lSjuLQYdocDkUgYp479Hgfe/Q2aTzbDO+rlFqFWqzMfnAJIoghJlGCwmrBozRI0PtSE+rVLkWPMgXfYi6EeDwYu96KnrRv9l3sw2O2Bb2gMkWCYxzmNTpORdWREgBQX8eh3HkPTfavhKiuDs7AQFquZAjknRZYAMgb6a9Zq8cAjG3D/wxvQ0d6JwwcO4tD7h9B2sRXxWBwarQaqKUprsijSNhFWUleOFRsasfKBRrhqS/ln9B1ZhK3IAUdJPhbefQcXkj4P+4MYdY9iqMeNC8fO4fAbB/iUns4i0hKgKDLUJiO+sflRNDYsRDiWEFSWgUjkRpKJ/Wjyc7KQ5154Fk88sxV/PHMWB/YdwPEjH2Ogb4CToNYkXk+apiOvwMa13PhwE2pXLoDBYkx8F09YQwpUHVI8uBZ6kwEuixGVi6thK3Hid78+AimYsNrpMC0BlMoWb/g6qp78LvQVFQiHADGLRSBK6+lQa7RoWNuIxnsa4e4bwomjH2H3z3eh9WIb15CrpgTrnn4Qd3xlBRwuJ19pIq3GwunrfQL5v1ql4nEnFoqA5Rng+tsNGDvYAt/hVjDN1EF5WgJI+zmFRcgpLJ529YUPghZohIRlTFwupPNYUha704EtT26EpMnB9hf/ntSPu7aswwN//k2E/CHEKdZkARLeMzyC0xdakWcx4+47FoFSHI3dCLXDlHbVLr0LSBI3uWtBgZ0Epr8kXFxU4A2G4QsE4czLhcmg4TFhwm0Jc5eAUBhwrr0P9qUrERj6DKbGSkT94RvMOhOQ5ptb2rD30FHkWsyor67gUyTFCtCRBmkJmAhJljEy5odn1IuBwRH0D41gxBtALB7nlzIw1FYUY9n8GpQUOqASkgFSnvAkpuKZY4LJ2U/oNBWn3CAbZEUA5TdX+gax94NjMBly4LRZUVVShLuX5sGea4FBr+OEnL3Yjt2//R0Mei2W1FWhvrYCNquRW8vnsSyxijsTkKBk+pSPzBZZEUCDdxU48ZdbHkaOXssJSa5VJnwfQFmRE5UuJ4LhOC5d7cGZi+04/oeLKHTkYfWyhaguK57VmFWCgJaOq/issws1pS4smz9vVs/LigACDUCt00KRgbjyeSwga04plIgik1xSV8mP4bEAtwr3iBc15cVpA1M6HDjxCc60tGFRVQWWzqtJd/m0yJoAclcSloQMR2IY9fnhHh5Dn2cYQ6M+VJUW4Y55SZNPBr1ciwlfu3spj0kUBLPNjlXJ3F+kgMynPQYdT7PZrLdmsiKABu4e9uLoJ+cwNOpHKBKFSmCwmAwodNgwr6IY7Vf78Pv/uYgipw3LF9agtswFQ456ylkhHShP6HEPwhcMoawgHyajId0tWSErAggKGOxWCxbXVvIgaDEZodNQUEpYdtPyhdzkP23rwJHT53DgWDPmVbqwfEENCp02JNchMoLAGIKRKH6y9z30DQ7jkXvXYOO6NRndmymyIoACXX6eBetXL+X/k0mT35NZ03kqESKTv7dhMZpWLEbPgAdnWy7jzf2HsXRBNR5oWpE2BlCU52QrVHXKiNPymCAgwneCZj9lXousCCCQ0OT/PBYkZwFKhHwTE6Fk7lRWnI/Kknz4gysQicW5K6inkYHq/Uu9PZAVBVWuouQ+bOKGdIXNTJA1AdkmQkQUEabXaZGj0yaSsykIIM1f6uvFq2/tgSQpeOHbm1BeVDATuTJGVgTMRSJEleSUYEAsFh/PKaKx9NXcbJEVAbciEeI9CFRYKTfH5CciKwIIqUSIgl5skkyUfJ+OmSZCVNLSfE+xgOIAgc7pIPcj0HJc6jMel2R5/Dzb5DprAhLROb3hJarExHWZJkIktDPPikVV5RAlGQX2PJ7wLK6p4rlATZmLE7SwqgKBUAT1NVX8+ZWuItSWlSCfKtGcHISDvvQDTGJGBGQLPmVmULeQJh25VvxgyyauSd6Eoyh46hvrE6vBgsDjwvq7VuGrDSv4OVWhi6orsaCqnOcNvBQOZKChW0lANkiZPbe05I1U2xMZqeqP/k56TivEQubCEzLrMLgNMFGsdOeZYtYuwNczkm08Kbvl2SFliZmOIg1okYUKn1QixLWf2ozJJCBNg6wIoBerrlnAEWUgIMoYiUnoj4joCcehFxgWWnRw5WiQo2IzJiMlNPl1VBTRMzqKNncfQrEoiq025JutyDMYYdTqxlNn7gJZ7hxnTAAJH5YVeKIi3ElhByIihqISArSef83628fDITi1atSZtZOSMRUmCt1LQnv60e4ZwFDAh3gyvz6LDi60UatFnsHEySiy5iHfbIHdaOHPyRQZEUBaeL/fj4gswxeXEUsKS2TTd7TGr9NSAcP4vj41K7qjcfRH4pOSYRAYt6QU6BkalQpRMT6p0PwdggCtVpMoQnhDpIJgLAp/JILO4UEuMpFi0uth0Og4CZnQkJaA1EP6IiL/n3xRq1WP7+ZSC1rE44b/ymVI4RBsS5ZB58zncYH6BWiw7qh4HRn1Vh1CTJWcthiGgwEcbDmHloHecU2nhNbQlpo6sfwc9/gRaR+EOs8ATZEVKrMean2yDpeJFBm+cBjeUAhq/VxtjdHcqtFAi8QOsBgKItIzwAX2fnYRvkttCPX18MYG0rzekQ/HyjtRsPZe5C6sh9poApPE8c4wToabtsi0vCpUCSp82tsFkUrepKbJGmjDk5aU5WAUofMeBJo7EWl1Q/JHeBmqMumgLTBDW2qDrsIObXEu1DYDVCQ4pdJEWgbxII0FMN6NNdZyAWOfnoO3tQX+K+0IuwcghUKJllVqcqBVWt6ypkZsbBQ9v/0v9B08AFN5JfJXr+GHsbySX8P4/p503Up4ygX4Xp5agCLKiPaMIni2G8Fz3VzzpGH6jmkTQ5YDUYR9EYRb3fw+Qa+B2maEtiQX+nIHdNUOyBHe+zItpiWAujV6f7Mf3fvegRiJ8GeRsFzgKVpYiJBUl0eg8wp8l9vQ+c7b3BoK194L+8o7oXPkQ6B9wVSdz02cQRoLIXihH8Hmq4h0DEEhAWjLm1vDBDmILL6fkEhllLiEWL8Xsd4xBE52gulo30E17bYYgRMQoSlbEKi74Qa2pORO50xaV2jjQ6VWQ4nHMdx8mh86h5O7SNG6+yGLiRgRbnMjcLoToQt9EEdDCRMmwZPazgi8k518Knk1LdPHxBvdICmirKcrkgTQLy0iRoNXYzIVRN0D1+eHGfhRWlAcSVpMbGyEu0j/hx/w2CIrEvpfPwIlJiVMfJqNzKzABZ2gUEXhPYZqk9EvUW9cyn52AGG10XzVUF7B/fNmgpoVU9bEZ4lkyshoGp2DLbLpQHucBlcpNLm5XXGAl4wJB2JMUZlUH9lXNSQ2FW8Fru33z2TCngMQAfRrEo1Fe3wPY1zTn3dN67DP3rAqQj5K8+mfGkgmjTUXztWrRabBr1LyjROw04TzpurK/aWbHsvohwhfNlDC5nromzDNqzssWnD6BgLIDZgRL5dv3jxGPzPJ5NcYXxZQpws1aldufTqkNuMfUuZ/nQsQdpvZBb3L/teLt23nfb5/CiSQ8Fq7HYu3/xMMZQU/3JXLxrV/AwGcBDv7ae6Sum3LX3sd5vkLIIXDX8qYQD5PY6dO9RWvvQ77qsWv7Hbg1YlWO2X8fXxQeT7SN/zjzjd/Ye359TuIjYyMZ4FzkhvcDFCVmGzp0Vit3Ocrt343mFNW8NLbTvavk71y2glos0dZJivY5m9pf5B+aTF0+iRC3V0QA/7k0vAtmr/SIrGESu18NM/bVt0JR1OTZFlQd1Aw4KXdVnZqqkdkJMETQWWVHMMjoldcEx0bKxcDAQtkJaN7bxlor9Jo9FOSo83VHmdqvLvTwo6ne392QjCGrbKcKwMWahSjIuK2gB6Ih6EgB763gDHGaF/p/5ER/hdS8ZZeMtWRnQAAAABJRU5ErkJggg==">
+<title>Study Roadmap</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#141c30;--field:#0d1527;--text:#e8edf8;--muted:#a9b5cc;--line:#303b52;--accent:#52d9f5;--good:#50d6a0}
+[data-theme=light]{color-scheme:light;--bg:#f1f4fa;--panel:#fff;--field:#f4f6fb;--text:#19233a;--muted:#52617a;--line:#ccd4e2;--accent:#007c99;--good:#087a50}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,sans-serif}main,nav,.header-inner{max-width:1160px;margin:auto;padding:16px}header{border-bottom:1px solid var(--line)}.banner{display:block;width:100%;max-height:200px;object-fit:cover}.header-inner,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(24px,5vw,38px)}h2{font-size:23px}h3{font-size:18px}.muted,small{color:var(--muted)}nav{display:flex;gap:8px;overflow:auto;position:sticky;top:0;background:var(--bg);z-index:2;border-bottom:1px solid var(--line)}button,input,select,textarea{font:inherit;color:var(--text);border:1px solid var(--line);border-radius:8px;background:var(--field);padding:9px 12px}button{cursor:pointer}button:hover,a:hover{border-color:var(--accent)}button.active,button.primary{background:var(--accent);color:var(--bg);font-weight:650}button.danger{color:#ef7777}a{color:var(--accent);overflow-wrap:anywhere}input[type=checkbox]{accent-color:var(--accent);width:19px;height:19px;flex:none}textarea{width:100%;min-height:85px;resize:vertical}label{display:flex;gap:8px;align-items:center}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px}.card,details.phase{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}.phase{border-left:4px solid var(--phase)!important}summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}.phaseicon{width:64px;height:64px;object-fit:contain}.badge{width:42px;height:42px;object-fit:contain}.track{height:9px;border-radius:9px;background:var(--line);overflow:hidden;margin:8px 0}.fill{height:100%;background:var(--phase,var(--accent));border-radius:9px}.topic{border-top:1px solid var(--line);padding:14px 0}.task{padding:4px 0}.task:has(input:checked) span{text-decoration:line-through;color:var(--muted)}.tag{font-size:12px;border:1px solid var(--line);border-radius:20px;padding:2px 8px;color:var(--muted)}.stack{display:grid;gap:10px}.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}.field{display:grid;gap:4px}.field label{display:block}.stat{font-size:27px;font-weight:700}.chart{width:100%;display:block;max-height:300px}.heat{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;max-width:490px}.day{border:1px solid var(--line);border-radius:5px;text-align:center;padding:5px 0;font-size:12px;background:var(--field)}.day.on{background:#188b67;color:white}.notice{border:1px solid #b98a37;padding:12px;border-radius:10px;margin-bottom:14px}.resource{padding:6px 0;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.resource a{flex:1}.hidden{display:none!important}.smallbtn{padding:4px 8px;font-size:13px}hr{border:0;border-top:1px solid var(--line);margin:14px 0}footer{padding:20px;text-align:center;color:var(--muted)}@media(max-width:540px){main,nav,.header-inner{padding:10px}.card,details.phase{padding:12px}.phaseicon{width:46px;height:46px}nav button{white-space:nowrap}button{min-height:38px}}
+</style>
+<style id="fx">
+:root{--bg:#070b18}
+body{background:radial-gradient(900px 500px at 8% -5%,#22d3ee22,transparent 60%),radial-gradient(800px 500px at 100% 10%,#a78bfa2b,transparent 60%),radial-gradient(900px 600px at 50% 110%,#f472b61c,transparent 60%),var(--bg);background-attachment:fixed}
+header{position:relative;border:0;max-width:1160px;margin:16px auto 0;padding:0 16px}
+.banner{max-height:none;height:clamp(170px,24vw,270px);border-radius:22px;box-shadow:0 20px 50px #0007}
+.header-inner{position:absolute;inset:0 16px auto 16px;padding:22px 26px;align-items:flex-start;color:#fff;text-shadow:0 2px 12px #000a}
+.header-inner .muted{color:#c7d2fe}.header-inner button{background:#0b1020aa;color:#fff;backdrop-filter:blur(8px)}
+h1{background:linear-gradient(90deg,#fff,#67e8f9,#c4b5fd,#fff);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;animation:shine 8s linear infinite}
+nav{background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(12px)}
+button{border-radius:12px;transition:transform .18s,box-shadow .18s,border-color .18s}
+button:hover{transform:translateY(-2px);box-shadow:0 8px 20px #22d3ee33}button:active{transform:scale(.96)}
+button.active,button.primary{background:linear-gradient(120deg,#22d3ee,#a78bfa);color:#08101f;border-color:transparent}
+.card,details.phase{border-radius:20px;background:linear-gradient(145deg,color-mix(in srgb,var(--panel) 92%,#6366f1),var(--panel) 60%);box-shadow:0 10px 30px #0004;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover,details.phase:hover{border-color:#818cf8aa;box-shadow:0 14px 40px #6366f133}
+.grid>.card:hover{transform:translateY(-4px)}
+.track{height:12px}
+.fill{background:linear-gradient(90deg,var(--phase,#22d3ee),#a78bfa);transition:width 1s cubic-bezier(.2,.8,.2,1);position:relative;overflow:hidden}
+.fill:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,#fff7 50%,transparent 70%);animation:sweep 2.4s infinite}
+.stat{font-size:34px;background:linear-gradient(90deg,#22d3ee,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}
+.phaseicon{width:72px;height:72px}.phase summary:hover .phaseicon{animation:wiggle .6s}
+.badge{width:58px;height:58px;animation:float 3s ease-in-out infinite}
+.task{border-radius:10px;padding:8px 10px;transition:background .2s,padding .2s}.task:hover{background:#818cf81f;padding-left:16px}
+input[type=checkbox]{width:21px;height:21px}
+.enter .card,.enter details.phase,.enter>h2{animation:rise .55s both cubic-bezier(.2,.8,.2,1)}
+.enter .card:nth-child(2),.enter details.phase:nth-of-type(2){animation-delay:.07s}.enter .card:nth-child(3),.enter details.phase:nth-of-type(3){animation-delay:.14s}
+.enter details.phase:nth-of-type(n+4){animation-delay:.2s}
+.hero{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center}
+.orb{width:84px;height:84px;border-radius:50%;display:grid;place-content:center;text-align:center;font-weight:800;font-size:28px;background:conic-gradient(#22d3ee calc(var(--p)*1%),var(--line) 0);position:relative;isolation:isolate}
+.orb:before{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--panel);z-index:-1}
+.flame{font-size:44px;display:inline-block;animation:flicker 1.1s ease-in-out infinite alternate}.flame.off{animation:none;filter:grayscale(1);opacity:.45}
+.map{width:100%;display:block;border-radius:14px}
+.path-done{stroke-dasharray:1000;animation:draw 1.6s ease-out both}
+.pulse{animation:pulse 1.6s ease-out infinite;transform-box:fill-box;transform-origin:center}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:10px}
+.medal{border:1px solid var(--line);border-radius:16px;padding:14px 8px;text-align:center;opacity:.45;filter:grayscale(1);transition:transform .25s}
+.medal b{display:block;font-size:13px}.medal i{font-style:normal;font-size:34px;display:block}
+.medal.on{opacity:1;filter:none;border-color:#fbbf24;background:radial-gradient(circle at 50% 0,#fbbf2433,transparent 70%)}.medal:hover{transform:translateY(-4px) scale(1.04)}
+.enter .chart circle+circle{animation:ring 1.4s ease-out both}
+.enter .chart polyline{stroke-dasharray:1400;animation:draw2 1.8s ease-out both}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:grow .9s both cubic-bezier(.2,.8,.2,1)}
+.toast{position:fixed;right:18px;bottom:18px;z-index:20;padding:14px 20px;border-radius:14px;font-weight:700;color:#08101f;background:linear-gradient(120deg,#fde68a,#f59e0b);box-shadow:0 12px 30px #0008;animation:toast 2.8s both}
+canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:30}
+dialog{background:var(--panel);color:var(--text);border:1px solid #818cf8;border-radius:18px}dialog[open]{animation:rise .3s}dialog::backdrop{background:#000a;backdrop-filter:blur(4px)}
+@keyframes shine{to{background-position:-250% 0}}@keyframes sweep{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+@keyframes rise{from{opacity:0;transform:translateY(22px) scale(.98)}}@keyframes float{50%{transform:translateY(-6px) rotate(6deg)}}
+@keyframes wiggle{25%{transform:rotate(-8deg) scale(1.1)}75%{transform:rotate(8deg) scale(1.1)}}
+@keyframes flicker{to{transform:scale(1.14) rotate(4deg)}}@keyframes draw{from{stroke-dashoffset:1000}}@keyframes draw2{from{stroke-dashoffset:1400}to{stroke-dashoffset:0}}
+@keyframes ring{from{stroke-dasharray:0 500}}@keyframes grow{from{transform:scaleY(0)}}
+@keyframes pulse{from{transform:scale(1);opacity:.9}to{transform:scale(2.6);opacity:0}}
+@keyframes toast{0%{opacity:0;transform:translateY(30px)}12%,85%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-10px)}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(200px,100%),1fr));gap:12px;margin:10px 0 16px}
+.tile{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-height:178px;padding:14px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 22%,var(--panel)),var(--panel) 65%);transition:transform .2s,box-shadow .2s,border-color .2s}
+.tile:hover{transform:translateY(-5px);border-color:var(--c);box-shadow:0 12px 28px color-mix(in srgb,var(--c) 35%,transparent)}
+.tile .ico{width:48px;height:48px;border-radius:14px;display:grid;place-content:center;font-size:25px;background:color-mix(in srgb,var(--c) 28%,transparent);transition:transform .25s}
+.tile:hover .ico{transform:rotate(-8deg) scale(1.12)}
+.tile .name{font-weight:650;line-height:1.3}
+.tile.done,.tile.done:hover{border-color:#50d6a0;background:linear-gradient(160deg,#50d6a033,var(--panel) 70%)}
+.tile.next{border-color:var(--c);animation:glow 1.8s ease-in-out infinite alternate}
+@keyframes glow{from{box-shadow:0 0 0 0 transparent}to{box-shadow:0 0 22px 1px color-mix(in srgb,var(--c) 55%,transparent)}}
+.tile .acts{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:6px;width:100%}
+.tile .acts button{padding:7px 4px;font-size:12.5px;white-space:nowrap;border-radius:10px}
+.tile .go{background:var(--c);border-color:var(--c);color:#08101f;font-weight:700}
+.tile.done .go{background:#50d6a0;border-color:#50d6a0}
+dialog.materials{width:min(520px,92vw);padding:20px}
+.mrow{display:flex;gap:8px;align-items:center;margin-bottom:10px}
+.mrow a{flex:1;min-width:0;display:flex;gap:12px;align-items:center;text-decoration:none;color:var(--text);border:1px solid var(--line);border-radius:14px;padding:12px;transition:transform .2s,border-color .2s}
+.mrow a:hover{transform:translateX(4px)}.mrow small{display:block}.mico{font-size:22px;width:28px;text-align:center}
+dialog.materials summary{margin:12px 0 8px;color:var(--accent)}
+.fields{grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr))}.field{min-width:0}.field input,.field select{width:100%;min-width:0}.phase,.topic{min-width:0}
+@media(max-width:640px){.hero{grid-template-columns:auto 1fr}.header-inner{padding:12px}.header-inner p{display:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><img class="banner" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDQwMCIgd2lkdGg9IjE2MDAiIGhlaWdodD0iNDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImhiZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzBiMTAyMCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzFlMWI0YiIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJocCIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzIyZDNlZSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E3OGJmYSIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJoZyI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjYTc4YmZhIiBzdG9wLW9wYWNpdHk9Ii41NSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E3OGJmYSIgc3RvcC1vcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjE2MDAiIGhlaWdodD0iNDAwIiByeD0iMjgiIGZpbGw9InVybCgjaGJnKSIvPjxjaXJjbGUgY3g9IjY4MyIgY3k9Ijk3IiByPSIyIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjUzIi8+PGNpcmNsZSBjeD0iMTY4IiBjeT0iMjk0IiByPSIxIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjM4Ii8+PGNpcmNsZSBjeD0iMTM4IiBjeT0iMjc5IiByPSIxIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjIyIi8+PGNpcmNsZSBjeD0iOTA4IiBjeT0iMjM0IiByPSIxIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjMyIi8+PGNpcmNsZSBjeD0iMTE0OCIgY3k9IjIzNyIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC42MSIvPjxjaXJjbGUgY3g9IjI3MyIgY3k9IjEzNCIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC40OSIvPjxjaXJjbGUgY3g9IjgzMiIgY3k9IjQ1IiByPSIxIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjIyIi8+PGNpcmNsZSBjeD0iMjkyIiBjeT0iMTY4IiByPSIyIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjI3Ii8+PGNpcmNsZSBjeD0iMjYxIiBjeT0iMTc3IiByPSIxIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjI1Ii8+PGNpcmNsZSBjeD0iMTE4OSIgY3k9IjExNiIgcj0iMS41IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjI1Ii8+PGNpcmNsZSBjeD0iMTQ3OCIgY3k9IjUyIiByPSIxIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjUxIi8+PGNpcmNsZSBjeD0iMTAzNiIgY3k9IjI5MiIgcj0iMiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC41OSIvPjxjaXJjbGUgY3g9Ijk3MyIgY3k9IjI1MiIgcj0iMS41IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjM1Ii8+PGNpcmNsZSBjeD0iMzg4IiBjeT0iMTQ0IiByPSIxIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjQ5Ii8+PGNpcmNsZSBjeD0iMTA5NSIgY3k9IjI3MyIgcj0iMS41IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjU2Ii8+PGNpcmNsZSBjeD0iNjA5IiBjeT0iNTciIHI9IjEiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNDYiLz48Y2lyY2xlIGN4PSIzNTciIGN5PSIxOTUiIHI9IjEiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNjciLz48Y2lyY2xlIGN4PSI4ODMiIGN5PSI0MCIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC41OCIvPjxjaXJjbGUgY3g9IjExOTMiIGN5PSIxODAiIHI9IjEuNSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC41NSIvPjxjaXJjbGUgY3g9IjEyMzciIGN5PSIyNzQiIHI9IjIiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuMjMiLz48Y2lyY2xlIGN4PSIyMTEiIGN5PSIxNTgiIHI9IjIiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNTUiLz48Y2lyY2xlIGN4PSIxNTMiIGN5PSI1MSIgcj0iMS41IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjUyIi8+PGNpcmNsZSBjeD0iMTQxNSIgY3k9IjI0OCIgcj0iMS41IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjU2Ii8+PGNpcmNsZSBjeD0iMTM4OSIgY3k9IjE5NyIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC42NyIvPjxjaXJjbGUgY3g9Ijc0NyIgY3k9IjEwNiIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC40NSIvPjxjaXJjbGUgY3g9IjQ2NiIgY3k9IjE2NyIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC41NyIvPjxjaXJjbGUgY3g9IjgzNCIgY3k9IjIyMCIgcj0iMiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4yNCIvPjxjaXJjbGUgY3g9IjkzOSIgY3k9IjIyNSIgcj0iMS41IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjY0Ii8+PGNpcmNsZSBjeD0iOTAxIiBjeT0iMTYyIiByPSIyIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjY5Ii8+PGNpcmNsZSBjeD0iMTQxOCIgY3k9IjIxNCIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4yOCIvPjxjaXJjbGUgY3g9IjM4MCIgY3k9Ijk3IiByPSIxIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjUzIi8+PGNpcmNsZSBjeD0iNDQiIGN5PSIyNjgiIHI9IjEiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuMzMiLz48Y2lyY2xlIGN4PSIyOCIgY3k9Ijk0IiByPSIyIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjQ3Ii8+PGNpcmNsZSBjeD0iMTI2OCIgY3k9IjE4MyIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC41NSIvPjxjaXJjbGUgY3g9IjEwNzUiIGN5PSI0NyIgcj0iMiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC42NSIvPjxjaXJjbGUgY3g9IjE0MTMiIGN5PSIyMjAiIHI9IjIiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNDAiLz48Y2lyY2xlIGN4PSIyMzIiIGN5PSIyNjYiIHI9IjIiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuMjMiLz48Y2lyY2xlIGN4PSIxNTciIGN5PSIxMjYiIHI9IjIiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuMjgiLz48Y2lyY2xlIGN4PSI3MTYiIGN5PSI0NiIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4yMCIvPjxjaXJjbGUgY3g9IjMyOSIgY3k9IjI5NCIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC42NyIvPjxjaXJjbGUgY3g9IjEyNzYiIGN5PSIzMyIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC42NCIvPjxjaXJjbGUgY3g9IjEyNzciIGN5PSIyMTIiIHI9IjEiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNTIiLz48Y2lyY2xlIGN4PSI3MzEiIGN5PSIyMDYiIHI9IjIiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuMjYiLz48Y2lyY2xlIGN4PSIxMDE5IiBjeT0iMjU4IiByPSIyIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjQ0Ii8+PGNpcmNsZSBjeD0iMTk1IiBjeT0iOTMiIHI9IjEiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNTciLz48Y2lyY2xlIGN4PSIxNTM2IiBjeT0iMTU1IiByPSIyIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjYxIi8+PGNpcmNsZSBjeD0iMzUwIiBjeT0iMjg0IiByPSIxIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjMwIi8+PGNpcmNsZSBjeD0iMTEwMSIgY3k9IjIwNSIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC41NSIvPjxjaXJjbGUgY3g9Ijc1IiBjeT0iMjkwIiByPSIxLjUiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNjkiLz48Y2lyY2xlIGN4PSIyMDYiIGN5PSIxNTMiIHI9IjEuNSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC42NSIvPjxjaXJjbGUgY3g9Ijc0OCIgY3k9IjEzNCIgcj0iMS41IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjUyIi8+PGNpcmNsZSBjeD0iMTI3NSIgY3k9IjExOSIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC42MSIvPjxjaXJjbGUgY3g9IjE1MzUiIGN5PSIxMzYiIHI9IjEiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNDYiLz48Y2lyY2xlIGN4PSI3NDgiIGN5PSIzNCIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC42MCIvPjxjaXJjbGUgY3g9Ijk4NyIgY3k9IjE1MiIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC41NSIvPjxjaXJjbGUgY3g9IjcyNSIgY3k9IjI0OCIgcj0iMS41IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjY4Ii8+PGNpcmNsZSBjeD0iNzY2IiBjeT0iNjEiIHI9IjEiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuMjUiLz48Y2lyY2xlIGN4PSI5ODIiIGN5PSIxMjAiIHI9IjEuNSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4zMCIvPjxjaXJjbGUgY3g9IjEyOTgiIGN5PSIyMCIgcj0iMiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC42NSIvPjxjaXJjbGUgY3g9IjcyNCIgY3k9IjYzIiByPSIxIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjY1Ii8+PGNpcmNsZSBjeD0iMTQ3NyIgY3k9IjEyMiIgcj0iMiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC42NCIvPjxjaXJjbGUgY3g9IjkwOCIgY3k9IjE5MCIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC42MCIvPjxjaXJjbGUgY3g9IjE0OTgiIGN5PSIyMjIiIHI9IjIiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNDAiLz48Y2lyY2xlIGN4PSIxOTMiIGN5PSIxMDEiIHI9IjEiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNzAiLz48Y2lyY2xlIGN4PSI3NiIgY3k9Ijk3IiByPSIyIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjYwIi8+PGNpcmNsZSBjeD0iMzE5IiBjeT0iMjYyIiByPSIxLjUiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuMjgiLz48Y2lyY2xlIGN4PSIxMTQyIiBjeT0iODciIHI9IjEiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuMjEiLz48Y2lyY2xlIGN4PSIxNTA3IiBjeT0iNzIiIHI9IjEiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNDIiLz48Y2lyY2xlIGN4PSI0MTgiIGN5PSIxMjgiIHI9IjEiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuMzMiLz48Y2lyY2xlIGN4PSI2MTkiIGN5PSIyNzYiIHI9IjEiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNTgiLz48Y2lyY2xlIGN4PSI2ODciIGN5PSIxNTIiIHI9IjIiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNjIiLz48Y2lyY2xlIGN4PSIxNDQiIGN5PSIyMDEiIHI9IjIiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNTMiLz48Y2lyY2xlIGN4PSIxMDc4IiBjeT0iMjM1IiByPSIxIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjQ3Ii8+PGNpcmNsZSBjeD0iMTA5MiIgY3k9IjI4MSIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC42NCIvPjxjaXJjbGUgY3g9IjM5NSIgY3k9IjIyIiByPSIxIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjI5Ii8+PGNpcmNsZSBjeD0iOTg5IiBjeT0iODEiIHI9IjEiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuMzYiLz48Y2lyY2xlIGN4PSIxMDgxIiBjeT0iMjkxIiByPSIyIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjU5Ii8+PGNpcmNsZSBjeD0iMjM3IiBjeT0iNDkiIHI9IjEiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuMzAiLz48Y2lyY2xlIGN4PSIxMDYiIGN5PSI3MCIgcj0iMiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC40OCIvPjxjaXJjbGUgY3g9IjE1NzYiIGN5PSI1MiIgcj0iMiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4zNiIvPjxjaXJjbGUgY3g9IjEwNTUiIGN5PSIyODIiIHI9IjEiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNTUiLz48Y2lyY2xlIGN4PSI5NDYiIGN5PSIyODAiIHI9IjIiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNDUiLz48Y2lyY2xlIGN4PSI1MjciIGN5PSIyODciIHI9IjEuNSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC42NiIvPjxjaXJjbGUgY3g9IjQzNCIgY3k9IjI0OSIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC40MSIvPjxjaXJjbGUgY3g9IjgyMyIgY3k9IjI0NiIgcj0iMS41IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjI0Ii8+PGNpcmNsZSBjeD0iNTEyIiBjeT0iMjM5IiByPSIxIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjMxIi8+PGNpcmNsZSBjeD0iNjQwIiBjeT0iODIiIHI9IjEiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNjciLz48Y2lyY2xlIGN4PSIxMzM3IiBjeT0iMjA3IiByPSIxIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjMzIi8+PGNpcmNsZSBjeD0iMzAxIiBjeT0iMjU5IiByPSIxIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjU3Ii8+PGNpcmNsZSBjeD0iMjEyIiBjeT0iMjIzIiByPSIyIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjI4Ii8+PGNpcmNsZSBjeD0iMTM4NyIgY3k9IjEzNCIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC41NSIvPjxjaXJjbGUgY3g9IjEwNzUiIGN5PSIyMjYiIHI9IjEuNSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC40MSIvPjxjaXJjbGUgY3g9Ijc1MCIgY3k9IjE4MyIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC41NiIvPjxjaXJjbGUgY3g9IjU5IiBjeT0iMTkzIiByPSIyIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjQyIi8+PGNpcmNsZSBjeD0iNTciIGN5PSIyMTYiIHI9IjEuNSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC40NiIvPjxjaXJjbGUgY3g9IjYyNSIgY3k9IjI4MiIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4yNiIvPjxjaXJjbGUgY3g9IjQ4OCIgY3k9IjczIiByPSIxIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjMzIi8+PGNpcmNsZSBjeD0iMTAxIiBjeT0iMTEyIiByPSIxLjUiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNTgiLz48Y2lyY2xlIGN4PSI4ODQiIGN5PSIxNTIiIHI9IjIiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuMjciLz48Y2lyY2xlIGN4PSIxMDc0IiBjeT0iMjczIiByPSIxLjUiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuMjQiLz48Y2lyY2xlIGN4PSIxMzciIGN5PSIxMTMiIHI9IjIiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNjUiLz48Y2lyY2xlIGN4PSI1NzAiIGN5PSIyOCIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC42MCIvPjxjaXJjbGUgY3g9IjE5MSIgY3k9IjEzMyIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4zMyIvPjxjaXJjbGUgY3g9IjI2OSIgY3k9IjI1MiIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4zNyIvPjxjaXJjbGUgY3g9IjExNTIiIGN5PSIyMzMiIHI9IjEuNSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC41MSIvPjxjaXJjbGUgY3g9IjEwOCIgY3k9IjI4OSIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC42NyIvPjxjaXJjbGUgY3g9IjM1MCIgY3k9IjE1NCIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4yOSIvPjxjaXJjbGUgY3g9IjY1OCIgY3k9IjE3NiIgcj0iMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4zNCIvPjxjaXJjbGUgY3g9IjEwNDQiIGN5PSIxMTEiIHI9IjEuNSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4zNyIvPjxjaXJjbGUgY3g9IjU3IiBjeT0iMTQ4IiByPSIxIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjIxIi8+PGNpcmNsZSBjeD0iMTQyMCIgY3k9IjkwIiByPSIxNzAiIGZpbGw9InVybCgjaGcpIi8+PHBhdGggZD0iTTAgMzMwIEwyMjAgMjUwIEwzODAgMzIwIEw2MjAgMjEwIEw4MjAgMzEwIEwxMDQwIDIwMCBMMTIyMCAyNzAgTDE0MjAgMTAwIEwxNjAwIDI1MCBWNDAwIEgwWiIgZmlsbD0iIzE1MWEzYSIvPjxwYXRoIGQ9Ik0wIDM3MCBMMzAwIDMxMCBMNTYwIDM2NSBMOTAwIDI5MCBMMTE4MCAzNjAgTDE0MjAgMjgwIEwxNjAwIDM0MCBWNDAwIEgwWiIgZmlsbD0iIzEwMTQyZSIvPjxwYXRoIGQ9Ik0xMjAgMzQ1IEwzNjAgMzAwIEw2MDAgMzI1IEw4NTAgMjU1IEwxMDgwIDI3MCBMMTI2MCAxODUgTDE0MjAgMTAwIiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjaHApIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1kYXNoYXJyYXk9IjEwIDkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjEyMCIgY3k9IjM0NSIgcj0iMTciIGZpbGw9IiMyMmQzZWUiIG9wYWNpdHk9Ii4yNSIvPjxjaXJjbGUgY3g9IjEyMCIgY3k9IjM0NSIgcj0iOSIgZmlsbD0iIzIyZDNlZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIzNjAiIGN5PSIzMDAiIHI9IjE3IiBmaWxsPSIjMzRkMzk5IiBvcGFjaXR5PSIuMjUiLz48Y2lyY2xlIGN4PSIzNjAiIGN5PSIzMDAiIHI9IjkiIGZpbGw9IiMzNGQzOTkiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iNjAwIiBjeT0iMzI1IiByPSIxNyIgZmlsbD0iI2E3OGJmYSIgb3BhY2l0eT0iLjI1Ii8+PGNpcmNsZSBjeD0iNjAwIiBjeT0iMzI1IiByPSI5IiBmaWxsPSIjYTc4YmZhIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9Ijg1MCIgY3k9IjI1NSIgcj0iMTciIGZpbGw9IiNmNDcyYjYiIG9wYWNpdHk9Ii4yNSIvPjxjaXJjbGUgY3g9Ijg1MCIgY3k9IjI1NSIgcj0iOSIgZmlsbD0iI2Y0NzJiNiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIxMDgwIiBjeT0iMjcwIiByPSIxNyIgZmlsbD0iI2ZiYmYyNCIgb3BhY2l0eT0iLjI1Ii8+PGNpcmNsZSBjeD0iMTA4MCIgY3k9IjI3MCIgcj0iOSIgZmlsbD0iI2ZiYmYyNCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIxMjYwIiBjeT0iMTg1IiByPSIxNyIgZmlsbD0iI2ZiNzE4NSIgb3BhY2l0eT0iLjI1Ii8+PGNpcmNsZSBjeD0iMTI2MCIgY3k9IjE4NSIgcj0iOSIgZmlsbD0iI2ZiNzE4NSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMTQyMCAxMDAgVjQyIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik0xNDIyIDQ0IEwxNDc4IDU4IEwxNDIyIDc2WiIgZmlsbD0iI2ZiYmYyNCIvPjwvc3ZnPg==" alt="" onerror="this.hidden=true"><div class="header-inner between"><div><h1>AI Engineering Roadmap</h1><p class="muted">28 Dec 2026 – 31 Jul 2027 · 15 hours / week</p></div><button id="theme">Light mode</button></div></header>
+<nav id="nav"></nav><main id="app"></main><footer>Study data stays in this browser. Export regularly to keep a backup.</footer>
+<script>
+'use strict';
+const ICONS=["data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJwaGFzZS0xLXB5dGhvbiIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzIyZDNlZSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzNiODJmNiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHg9IjgiIHk9IjgiIHdpZHRoPSIxODQiIGhlaWdodD0iMTg0IiByeD0iNDQiIGZpbGw9InVybCgjcGhhc2UtMS1weXRob24pIi8+PHJlY3QgeD0iMTgiIHk9IjE4IiB3aWR0aD0iMTY0IiBoZWlnaHQ9IjE2NCIgcng9IjM2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMjUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik02MiA3NiBMOTIgMTAwIEw2MiAxMjQgTTEwMiAxMzAgSDE0MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==","data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJwaGFzZS0yLWJhY2tlbmQiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMzNGQzOTkiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwZWE1ZTkiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iMTg0IiBoZWlnaHQ9IjE4NCIgcng9IjQ0IiBmaWxsPSJ1cmwoI3BoYXNlLTItYmFja2VuZCkiLz48cmVjdCB4PSIxOCIgeT0iMTgiIHdpZHRoPSIxNjQiIGhlaWdodD0iMTY0IiByeD0iMzYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4yNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGVsbGlwc2UgY3g9IjEwMCIgY3k9IjY1IiByeD0iNDIiIHJ5PSIxNSIvPjxwYXRoIGQ9Ik01OCA2NSBWMTM1IEM1OCAxNTUgMTQyIDE1NSAxNDIgMTM1IFY2NSBNNTggMTAwIEM1OCAxMjAgMTQyIDEyMCAxNDIgMTAwIi8+PC9nPjwvc3ZnPg==","data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJwaGFzZS0zLXJhZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2E3OGJmYSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzYzNjZmMSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHg9IjgiIHk9IjgiIHdpZHRoPSIxODQiIGhlaWdodD0iMTg0IiByeD0iNDQiIGZpbGw9InVybCgjcGhhc2UtMy1yYWcpIi8+PHJlY3QgeD0iMTgiIHk9IjE4IiB3aWR0aD0iMTY0IiBoZWlnaHQ9IjE2NCIgcng9IjM2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMjUiIHN0cm9rZS13aWR0aD0iMiIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik02MCA1MiBIMTEyIEwxMzIgNzIgVjEwMCBNNjAgNTIgVjE0OCBIOTIgTTc2IDgyIEgxMDggTTc2IDEwNCBIOTIiLz48Y2lyY2xlIGN4PSIxMjIiIGN5PSIxMjQiIHI9IjIzIi8+PHBhdGggZD0iTTEzOSAxNDEgTDE1NCAxNTYiLz48L2c+PC9zdmc+","data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJwaGFzZS00LWFnZW50cyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2Y0NzJiNiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E4NTVmNyIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHg9IjgiIHk9IjgiIHdpZHRoPSIxODQiIGhlaWdodD0iMTg0IiByeD0iNDQiIGZpbGw9InVybCgjcGhhc2UtNC1hZ2VudHMpIi8+PHJlY3QgeD0iMTgiIHk9IjE4IiB3aWR0aD0iMTY0IiBoZWlnaHQ9IjE2NCIgcng9IjM2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMjUiIHN0cm9rZS13aWR0aD0iMiIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xMDAgNjIgTDYyIDEzNiBIMTM4IFoiLz48L2c+PGNpcmNsZSBjeD0iMTAwIiBjeT0iNjIiIHI9IjE3IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNjIiIGN5PSIxMzYiIHI9IjE3IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTM4IiBjeT0iMTM2IiByPSIxNyIgZmlsbD0iI2ZmZiIvPjwvc3ZnPg==","data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJwaGFzZS01LXF1YWxpdHkiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmYmJmMjQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmOTczMTYiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iMTg0IiBoZWlnaHQ9IjE4NCIgcng9IjQ0IiBmaWxsPSJ1cmwoI3BoYXNlLTUtcXVhbGl0eSkiLz48cmVjdCB4PSIxOCIgeT0iMTgiIHdpZHRoPSIxNjQiIGhlaWdodD0iMTY0IiByeD0iMzYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4yNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTEwMCA0NiBMMTQ4IDY0IFYxMDAgQzE0OCAxMzAgMTI4IDE0OCAxMDAgMTU4IEM3MiAxNDggNTIgMTMwIDUyIDEwMCBWNjQgWiBNNzYgMTAxIEw5NCAxMTkgTDEyNiA4MyIvPjwvZz48L3N2Zz4=","data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJwaGFzZS02LWZsYWdzaGlwIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmI3MTg1Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZjU5ZTBiIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iOCIgeT0iOCIgd2lkdGg9IjE4NCIgaGVpZ2h0PSIxODQiIHJ4PSI0NCIgZmlsbD0idXJsKCNwaGFzZS02LWZsYWdzaGlwKSIvPjxyZWN0IHg9IjE4IiB5PSIxOCIgd2lkdGg9IjE2NCIgaGVpZ2h0PSIxNjQiIHJ4PSIzNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjI1IiBzdHJva2Utd2lkdGg9IjIiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTAwIDQ0IEMxMjggNjIgMTM0IDEwMCAxMjIgMTM0IEg3OCBDNjYgMTAwIDcyIDYyIDEwMCA0NFogTTc4IDExMiBMNTggMTQyIEw4MCAxMzggTTEyMiAxMTIgTDE0MiAxNDIgTDEyMCAxMzggTTg4IDE0OCBMODQgMTYyIE0xMTIgMTQ4IEwxMTYgMTYyIE0xMDAgMTQ0IFYxNjYiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSI4OCIgcj0iMTMiLz48L2c+PC9zdmc+"], BADGE="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZCIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZkZTY4YSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2Y1OWUwYiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxwYXRoIGQ9Ik0xMDAgMTAwIEwxOTYuMCAxMDAuMCBMMTkzLjcgMTIxLjBaIiBmaWxsPSIjZmJiZjI0IiBvcGFjaXR5PSIuMzUiLz48cGF0aCBkPSJNMTAwIDEwMCBMMTgzLjEgMTQ4LjAgTDE3MC43IDE2NS4wWiIgZmlsbD0iI2ZiYmYyNCIgb3BhY2l0eT0iLjM1Ii8+PHBhdGggZD0iTTEwMCAxMDAgTDE0OC4wIDE4My4xIEwxMjguNyAxOTEuNloiIGZpbGw9IiNmYmJmMjQiIG9wYWNpdHk9Ii4zNSIvPjxwYXRoIGQ9Ik0xMDAgMTAwIEwxMDAuMCAxOTYuMCBMNzkuMCAxOTMuN1oiIGZpbGw9IiNmYmJmMjQiIG9wYWNpdHk9Ii4zNSIvPjxwYXRoIGQ9Ik0xMDAgMTAwIEw1Mi4wIDE4My4xIEwzNS4wIDE3MC43WiIgZmlsbD0iI2ZiYmYyNCIgb3BhY2l0eT0iLjM1Ii8+PHBhdGggZD0iTTEwMCAxMDAgTDE2LjkgMTQ4LjAgTDguNCAxMjguN1oiIGZpbGw9IiNmYmJmMjQiIG9wYWNpdHk9Ii4zNSIvPjxwYXRoIGQ9Ik0xMDAgMTAwIEw0LjAgMTAwLjAgTDYuMyA3OS4wWiIgZmlsbD0iI2ZiYmYyNCIgb3BhY2l0eT0iLjM1Ii8+PHBhdGggZD0iTTEwMCAxMDAgTDE2LjkgNTIuMCBMMjkuMyAzNS4wWiIgZmlsbD0iI2ZiYmYyNCIgb3BhY2l0eT0iLjM1Ii8+PHBhdGggZD0iTTEwMCAxMDAgTDUyLjAgMTYuOSBMNzEuMyA4LjRaIiBmaWxsPSIjZmJiZjI0IiBvcGFjaXR5PSIuMzUiLz48cGF0aCBkPSJNMTAwIDEwMCBMMTAwLjAgNC4wIEwxMjEuMCA2LjNaIiBmaWxsPSIjZmJiZjI0IiBvcGFjaXR5PSIuMzUiLz48cGF0aCBkPSJNMTAwIDEwMCBMMTQ4LjAgMTYuOSBMMTY1LjAgMjkuM1oiIGZpbGw9IiNmYmJmMjQiIG9wYWNpdHk9Ii4zNSIvPjxwYXRoIGQ9Ik0xMDAgMTAwIEwxODMuMSA1Mi4wIEwxOTEuNiA3MS4zWiIgZmlsbD0iI2ZiYmYyNCIgb3BhY2l0eT0iLjM1Ii8+PGNpcmNsZSBjeD0iMTAwIiBjeT0iMTAwIiByPSI3MiIgZmlsbD0idXJsKCNiZCkiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9IjYxIiBmaWxsPSIjMGIxMDIwIi8+PHBvbHlnb24gcG9pbnRzPSIxMDAuMCw1Mi4wIDExMi4zLDgzLjAgMTQ1LjcsODUuMiAxMjAuMCwxMDYuNSAxMjguMiwxMzguOCAxMDAuMCwxMjEuMCA3MS44LDEzOC44IDgwLjAsMTA2LjUgNTQuMyw4NS4yIDg3LjcsODMuMCIgZmlsbD0idXJsKCNiZCkiLz48L3N2Zz4=";
+// Curriculum IDs are permanent. Keep existing IDs when editing or adding items.
+const phases=[
+  {
+    "id": "p1",
+    "name": "Python, Git, terminal",
+    "start": "2026-12-28",
+    "end": "2027-01-31",
+    "color": "#52d9f5",
+    "gate": "A command-line expense tracker with tests is on GitHub.",
+    "topics": [
+      {
+        "id": "p1t1",
+        "name": "Python basics",
+        "tasks": [
+          {
+            "id": "p1t1k1",
+            "name": "Functions and variables"
+          },
+          {
+            "id": "p1t1k2",
+            "name": "Conditionals"
+          },
+          {
+            "id": "p1t1k3",
+            "name": "Loops"
+          },
+          {
+            "id": "p1t1k4",
+            "name": "Exceptions"
+          },
+          {
+            "id": "p1t1k5",
+            "name": "Libraries"
+          },
+          {
+            "id": "p1t1k6",
+            "name": "Unit tests"
+          },
+          {
+            "id": "p1t1k7",
+            "name": "File I/O"
+          },
+          {
+            "id": "p1t1k8",
+            "name": "Regular expressions"
+          },
+          {
+            "id": "p1t1k9",
+            "name": "Object-oriented programming"
+          },
+          {
+            "id": "p1t1k10",
+            "name": "Final project"
+          }
+        ],
+        "links": [
+          [
+            "Course",
+            "https://cs50.harvard.edu/python"
+          ]
+        ]
+      },
+      {
+        "id": "p1t2",
+        "name": "Git and terminal",
+        "tasks": [
+          {
+            "id": "p1t2k1",
+            "name": "Shell basics"
+          },
+          {
+            "id": "p1t2k2",
+            "name": "Commit"
+          },
+          {
+            "id": "p1t2k3",
+            "name": "Branch and merge"
+          },
+          {
+            "id": "p1t2k4",
+            "name": "Push to GitHub"
+          }
+        ],
+        "links": [
+          [
+            "Course",
+            "https://missing.csail.mit.edu"
+          ],
+          [
+            "Docs",
+            "https://git-scm.com/book"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p2",
+    "name": "Backend foundations",
+    "start": "2027-02-01",
+    "end": "2027-02-28",
+    "color": "#50d6a0",
+    "gate": "The expense tracker is an API with PostgreSQL that starts with one Docker command.",
+    "topics": [
+      {
+        "id": "p2t1",
+        "name": "uv and virtual environments",
+        "tasks": [
+          {
+            "id": "p2t1k1",
+            "name": "Review the topic materials"
+          },
+          {
+            "id": "p2t1k2",
+            "name": "Complete a small practice exercise"
+          },
+          {
+            "id": "p2t1k3",
+            "name": "Summarize learning and check understanding"
+          }
+        ],
+        "links": [
+          [
+            "Docs",
+            "https://docs.astral.sh/uv/"
+          ]
+        ]
+      },
+      {
+        "id": "p2t2",
+        "name": "Async and await",
+        "tasks": [
+          {
+            "id": "p2t2k1",
+            "name": "Review the topic materials"
+          },
+          {
+            "id": "p2t2k2",
+            "name": "Complete a small practice exercise"
+          },
+          {
+            "id": "p2t2k3",
+            "name": "Summarize learning and check understanding"
+          }
+        ],
+        "links": [
+          [
+            "Docs",
+            "https://docs.python.org/3/library/asyncio.html"
+          ]
+        ]
+      },
+      {
+        "id": "p2t3",
+        "name": "Pydantic",
+        "tasks": [
+          {
+            "id": "p2t3k1",
+            "name": "Review the topic materials"
+          },
+          {
+            "id": "p2t3k2",
+            "name": "Complete a small practice exercise"
+          },
+          {
+            "id": "p2t3k3",
+            "name": "Summarize learning and check understanding"
+          }
+        ],
+        "links": [
+          [
+            "Docs",
+            "https://pydantic.dev/docs/"
+          ]
+        ]
+      },
+      {
+        "id": "p2t4",
+        "name": "HTTP, REST and FastAPI",
+        "tasks": [
+          {
+            "id": "p2t4k1",
+            "name": "Review the topic materials"
+          },
+          {
+            "id": "p2t4k2",
+            "name": "Complete a small practice exercise"
+          },
+          {
+            "id": "p2t4k3",
+            "name": "Summarize learning and check understanding"
+          }
+        ],
+        "links": [
+          [
+            "Docs",
+            "https://fastapi.tiangolo.com/tutorial/"
+          ],
+          [
+            "Video",
+            "https://www.youtube.com/watch?v=0sOvCWFmrtA"
+          ]
+        ]
+      },
+      {
+        "id": "p2t5",
+        "name": "SQL and PostgreSQL",
+        "tasks": [
+          {
+            "id": "p2t5k1",
+            "name": "Review the topic materials"
+          },
+          {
+            "id": "p2t5k2",
+            "name": "Complete a small practice exercise"
+          },
+          {
+            "id": "p2t5k3",
+            "name": "Summarize learning and check understanding"
+          }
+        ],
+        "links": [
+          [
+            "Course",
+            "https://sqlbolt.com"
+          ]
+        ]
+      },
+      {
+        "id": "p2t6",
+        "name": "pytest, logging and error handling",
+        "tasks": [
+          {
+            "id": "p2t6k1",
+            "name": "Review the topic materials"
+          },
+          {
+            "id": "p2t6k2",
+            "name": "Complete a small practice exercise"
+          },
+          {
+            "id": "p2t6k3",
+            "name": "Summarize learning and check understanding"
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "p2t7",
+        "name": "Linux and Docker",
+        "tasks": [
+          {
+            "id": "p2t7k1",
+            "name": "Review the topic materials"
+          },
+          {
+            "id": "p2t7k2",
+            "name": "Complete a small practice exercise"
+          },
+          {
+            "id": "p2t7k3",
+            "name": "Summarize learning and check understanding"
+          }
+        ],
+        "links": [
+          [
+            "Docs",
+            "https://docs.docker.com/get-started/"
+          ],
+          [
+            "Course",
+            "https://www.freecodecamp.org/news/docker-full-course"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p3",
+    "name": "LLMs and RAG",
+    "start": "2027-03-01",
+    "end": "2027-03-31",
+    "color": "#a790ff",
+    "gate": "A Q&A app over SEBI circulars gives cited answers and has a 50-question test set.",
+    "topics": [
+      {
+        "id": "p3t1",
+        "name": "LLM APIs, structured output, streaming",
+        "tasks": [
+          {
+            "id": "p3t1k1",
+            "name": "Review the topic materials"
+          },
+          {
+            "id": "p3t1k2",
+            "name": "Complete a small practice exercise"
+          },
+          {
+            "id": "p3t1k3",
+            "name": "Summarize learning and check understanding"
+          }
+        ],
+        "links": [
+          [
+            "Docs",
+            "https://ai.google.dev/gemini-api/docs/pricing"
+          ]
+        ]
+      },
+      {
+        "id": "p3t2",
+        "name": "LLM internals",
+        "tasks": [
+          {
+            "id": "p3t2k1",
+            "name": "Review the topic materials"
+          },
+          {
+            "id": "p3t2k2",
+            "name": "Complete a small practice exercise"
+          },
+          {
+            "id": "p3t2k3",
+            "name": "Summarize learning and check understanding"
+          }
+        ],
+        "links": [
+          [
+            "Video",
+            "https://youtu.be/7xTGNNLPyMI"
+          ],
+          [
+            "Video",
+            "https://youtu.be/zduSFxRajkE"
+          ],
+          [
+            "Video",
+            "https://youtu.be/wjZofJX0v4M"
+          ],
+          [
+            "Video",
+            "https://youtu.be/eMlx5fFNoYc"
+          ],
+          [
+            "Course",
+            "https://huggingface.co/learn/llm-course"
+          ]
+        ]
+      },
+      {
+        "id": "p3t3",
+        "name": "Context engineering",
+        "tasks": [
+          {
+            "id": "p3t3k1",
+            "name": "Review the topic materials"
+          },
+          {
+            "id": "p3t3k2",
+            "name": "Complete a small practice exercise"
+          },
+          {
+            "id": "p3t3k3",
+            "name": "Summarize learning and check understanding"
+          }
+        ],
+        "links": [
+          [
+            "Docs",
+            "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+          ]
+        ]
+      },
+      {
+        "id": "p3t4",
+        "name": "Embeddings and pgvector",
+        "tasks": [
+          {
+            "id": "p3t4k1",
+            "name": "Review the topic materials"
+          },
+          {
+            "id": "p3t4k2",
+            "name": "Complete a small practice exercise"
+          },
+          {
+            "id": "p3t4k3",
+            "name": "Summarize learning and check understanding"
+          }
+        ],
+        "links": [
+          [
+            "Docs",
+            "https://github.com/pgvector/pgvector"
+          ]
+        ]
+      },
+      {
+        "id": "p3t5",
+        "name": "RAG: chunking, retrieval, citations",
+        "tasks": [
+          {
+            "id": "p3t5k1",
+            "name": "Prepare document chunks"
+          },
+          {
+            "id": "p3t5k2",
+            "name": "Retrieve relevant chunks"
+          },
+          {
+            "id": "p3t5k3",
+            "name": "Display citations"
+          },
+          {
+            "id": "p3t5k4",
+            "name": "Review answer quality"
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "p3t6",
+        "name": "First evals",
+        "tasks": [
+          {
+            "id": "p3t6k1",
+            "name": "Review the topic materials"
+          },
+          {
+            "id": "p3t6k2",
+            "name": "Complete a small practice exercise"
+          },
+          {
+            "id": "p3t6k3",
+            "name": "Summarize learning and check understanding"
+          }
+        ],
+        "links": [
+          [
+            "Docs",
+            "https://hamel.dev"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p4",
+    "name": "Agents",
+    "start": "2027-04-01",
+    "end": "2027-05-31",
+    "color": "#f58bc5",
+    "gate": "An agent uses 3 tools and my own MCP server.",
+    "topics": [
+      {
+        "id": "p4t1",
+        "name": "Agent loop in plain Python",
+        "tasks": [
+          {
+            "id": "p4t1k1",
+            "name": "Review the topic materials"
+          },
+          {
+            "id": "p4t1k2",
+            "name": "Complete a small practice exercise"
+          },
+          {
+            "id": "p4t1k3",
+            "name": "Summarize learning and check understanding"
+          }
+        ],
+        "links": [
+          [
+            "Docs",
+            "https://www.anthropic.com/engineering/building-effective-agents"
+          ]
+        ]
+      },
+      {
+        "id": "p4t2",
+        "name": "LangGraph",
+        "tasks": [
+          {
+            "id": "p4t2k1",
+            "name": "Review the topic materials"
+          },
+          {
+            "id": "p4t2k2",
+            "name": "Complete a small practice exercise"
+          },
+          {
+            "id": "p4t2k3",
+            "name": "Summarize learning and check understanding"
+          }
+        ],
+        "links": [
+          [
+            "Course",
+            "https://academy.langchain.com/collections/foundation"
+          ]
+        ]
+      },
+      {
+        "id": "p4t3",
+        "name": "Pydantic AI",
+        "tasks": [
+          {
+            "id": "p4t3k1",
+            "name": "Review the topic materials"
+          },
+          {
+            "id": "p4t3k2",
+            "name": "Complete a small practice exercise"
+          },
+          {
+            "id": "p4t3k3",
+            "name": "Summarize learning and check understanding"
+          }
+        ],
+        "links": [
+          [
+            "Docs",
+            "https://pydantic.dev/docs/ai/"
+          ]
+        ]
+      },
+      {
+        "id": "p4t4",
+        "name": "MCP server",
+        "tasks": [
+          {
+            "id": "p4t4k1",
+            "name": "Review the topic materials"
+          },
+          {
+            "id": "p4t4k2",
+            "name": "Complete a small practice exercise"
+          },
+          {
+            "id": "p4t4k3",
+            "name": "Summarize learning and check understanding"
+          }
+        ],
+        "links": [
+          [
+            "Course",
+            "https://huggingface.co/learn/mcp-course"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p5",
+    "name": "Production quality",
+    "start": "2027-06-01",
+    "end": "2027-06-30",
+    "color": "#f6bc59",
+    "gate": "Both projects have eval scores, a cost per request and one measured improvement.",
+    "topics": [
+      {
+        "id": "p5t1",
+        "name": "DeepEval",
+        "tasks": [
+          {
+            "id": "p5t1k1",
+            "name": "Review the topic materials"
+          },
+          {
+            "id": "p5t1k2",
+            "name": "Complete a small practice exercise"
+          },
+          {
+            "id": "p5t1k3",
+            "name": "Summarize learning and check understanding"
+          }
+        ],
+        "links": [
+          [
+            "Docs",
+            "https://deepeval.com"
+          ]
+        ]
+      },
+      {
+        "id": "p5t2",
+        "name": "Ragas metrics",
+        "tasks": [
+          {
+            "id": "p5t2k1",
+            "name": "Review the topic materials"
+          },
+          {
+            "id": "p5t2k2",
+            "name": "Complete a small practice exercise"
+          },
+          {
+            "id": "p5t2k3",
+            "name": "Summarize learning and check understanding"
+          }
+        ],
+        "links": [
+          [
+            "Docs",
+            "https://github.com/vibrantlabsai/ragas"
+          ]
+        ]
+      },
+      {
+        "id": "p5t3",
+        "name": "Guardrails and prompt injection",
+        "tasks": [
+          {
+            "id": "p5t3k1",
+            "name": "Review course materials"
+          },
+          {
+            "id": "p5t3k2",
+            "name": "Record key terminology"
+          },
+          {
+            "id": "p5t3k3",
+            "name": "Summarize learning in notes"
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "p5t4",
+        "name": "Cost control and tracing",
+        "tasks": [
+          {
+            "id": "p5t4k1",
+            "name": "Review the topic materials"
+          },
+          {
+            "id": "p5t4k2",
+            "name": "Complete a small practice exercise"
+          },
+          {
+            "id": "p5t4k3",
+            "name": "Summarize learning and check understanding"
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "p5t5",
+        "name": "LoRA on Google Colab",
+        "tasks": [
+          {
+            "id": "p5t5k1",
+            "name": "Review the topic materials"
+          },
+          {
+            "id": "p5t5k2",
+            "name": "Complete a small practice exercise"
+          },
+          {
+            "id": "p5t5k3",
+            "name": "Summarize learning and check understanding"
+          }
+        ],
+        "links": [
+          [
+            "Course",
+            "https://huggingface.co/learn"
+          ],
+          [
+            "Docs",
+            "https://colab.research.google.com"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p6",
+    "name": "Flagship project",
+    "start": "2027-07-01",
+    "end": "2027-07-31",
+    "color": "#ff857d",
+    "gate": "A research assistant for my options analytics platform is deployed. It reads and explains data and never places trades.",
+    "topics": [
+      {
+        "id": "p6t1",
+        "name": "Flagship delivery",
+        "tasks": [
+          {
+            "id": "p6t1k1",
+            "name": "Design"
+          },
+          {
+            "id": "p6t1k2",
+            "name": "Build"
+          },
+          {
+            "id": "p6t1k3",
+            "name": "Evals"
+          },
+          {
+            "id": "p6t1k4",
+            "name": "Deploy"
+          },
+          {
+            "id": "p6t1k5",
+            "name": "README"
+          },
+          {
+            "id": "p6t1k6",
+            "name": "Demo video"
+          },
+          {
+            "id": "p6t1k7",
+            "name": "Eval report"
+          }
+        ],
+        "links": []
+      }
+    ]
+  }
+];
+const topics=phases.flatMap(p=>p.topics), tasks=topics.flatMap(t=>t.tasks);
+const fresh=()=>({checks:{},gates:{},links:{},notes:{},logs:[],revisions:{},reviews:[],theme:'dark',exportDate:null,timer:null});
+const key='study-roadmap-v1';let state=fresh(), storageOK=true;
+try{const raw=localStorage.getItem(key);if(raw)state={...fresh(),...JSON.parse(raw)}}catch(e){storageOK=false}
+function save(){try{localStorage.setItem(key,JSON.stringify(state));storageOK=true}catch(e){storageOK=false}}
+const $=s=>document.querySelector(s), esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dateStr=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const today=()=>dateStr(new Date()), parse=d=>new Date(d+'T12:00:00'), add=(d,n)=>{let x=parse(d);x.setDate(x.getDate()+n);return dateStr(x)}, diff=(a,b)=>Math.round((parse(a)-parse(b))/86400000);
+const done=t=>!!state.checks[t.id], topicDone=t=>t.tasks.every(done), gate=p=>!!state.gates[p.id]?.checked, complete=p=>p.topics.every(topicDone)&&gate(p);
+const count=p=>p.topics.flatMap(t=>t.tasks).filter(done).length, total=p=>p.topics.flatMap(t=>t.tasks).length;
+const pct=p=>Math.round((count(p)+(gate(p)&&p.topics.every(topicDone)?1:0))/(total(p)+1)*100);
+const allCount=()=>tasks.filter(done).length;
+const topicName=id=>topics.find(t=>t.id===id)?.name||'Unknown topic';
+const btn=(label,act,id='',cls='')=>'<button class="'+cls+'" data-act="'+act+'" data-id="'+esc(id)+'">'+esc(label)+'</button>';
+const field=(label,html)=>'<div class="field"><label>'+label+'</label>'+html+'</div>';
+const options=()=>topics.map(t=>'<option value="'+t.id+'">'+esc(t.name)+'</option>').join('');
+let view='Today',openPhases=new Set(['p1']),month=today().slice(0,7), editLink=null;
+const views=['Today','Roadmap','Progress','Study log','Notes & revision','Weekly review','Data'];
+function render(){document.documentElement.dataset.theme=state.theme;$('#theme').textContent=state.theme==='dark'?'Light mode':'Dark mode';$('#nav').innerHTML=views.map(v=>btn(v,'view',v,v===view?'active':'')).join('');
+let html=({Today:todayView,Roadmap:roadmap,Progress:progress,'Study log':logView,'Notes & revision':notesView,'Weekly review':reviewView,Data:dataView}[view])();
+$('#app').innerHTML=(!storageOK?'<p class="notice">Browser storage is unavailable. Export your data before closing.</p>':'')+html;updateTimer();}
+function weekStart(){return add(today(),-((new Date().getDay()+6)%7))}
+function weekHours(){let w=weekStart();return state.logs.filter(l=>l.date>=w&&l.date<=add(w,6)).reduce((a,l)=>a+Number(l.hours),0)}
+function hoursCard(){let h=weekHours();return '<div class="card"><h3>This week</h3><div class="stat">'+h.toFixed(1)+' / 15 h</div><div class="track"><div class="fill" style="width:'+Math.min(100,h/15*100)+'%"></div></div><small>Monday – Sunday</small></div>'}
+function planned(d){return phases.reduce((a,p)=>a+total(p)*Math.max(0,Math.min(1,(diff(d,p.start)+1)/(diff(p.end,p.start)+1))),0)}
+function todayView(){let d=today(),p=phases.find(p=>d>=p.start&&d<=p.end),delta=allCount()-Math.round(planned(d)),next=topics.flatMap(t=>t.tasks.map(k=>({...k,topic:t.name}))).filter(k=>!done(k)).slice(0,3);
+return '<h2>Today</h2><p class="muted">'+esc(d)+'</p><div class="grid">'+hoursCard()+'<div class="card"><h3>Schedule</h3><div class="stat">'+(delta===0?'On track':Math.abs(delta)+' '+(delta>0?'ahead':'behind'))+'</div><small>Compared with evenly paced tasks</small><hr><b>'+esc(p?p.name:d<phases[0].start?'Roadmap has not started':'Roadmap period ended')+'</b><p class="muted">'+(p?Math.max(0,diff(p.end,d)+1)+' days left in phase':'')+'</p></div><div class="card"><h3>Streak</h3><div class="stat">'+streak()+' days</div><small>At least 30 minutes per day</small></div></div><div class="card"><h3>Next 3 tasks</h3>'+(next.length?next.map(k=>taskHTML(k)).join(''):'All tasks completed.')+'</div>'+revisionDue()+((d>=phases[0].start&&new Date().getDay()===0&&!state.reviews.some(r=>r.date===d))?'<div class="notice">Sunday review is due. '+btn('Write review','view','Weekly review')+'</div>':'')+exportReminder();}
+function taskHTML(k){return '<label class="task"><input type="checkbox" data-check="'+k.id+'" '+(done(k)?'checked':'')+'><span>'+esc(k.name)+(k.topic?' <small>· '+esc(k.topic)+'</small>':'')+'</span></label>'}
+function linkList(t){let links=state.links[t.id]??t.links.map(([type,url],i)=>({id:'base'+i,type,url}));return links.map(l=>'<div class="resource"><span class="tag">'+esc(l.type)+'</span><a href="'+esc(l.url)+'" target="_blank" rel="noopener noreferrer">'+esc(l.url)+'</a>'+btn('Edit','editlink',t.id+'|'+l.id,'smallbtn')+btn('Remove','removelink',t.id+'|'+l.id,'smallbtn danger')+'</div>').join('')}
+function roadmap(){return '<h2>Roadmap</h2>'+phases.map((p,i)=>'<details class="phase" data-phase="'+p.id+'" style="--phase:'+p.color+'" '+(openPhases.has(p.id)?'open':'')+'><summary><div class="row"><img class="phaseicon" src="'+ICONS[i]+'" alt="" onerror="this.hidden=true"><div style="flex:1"><h3>'+esc(p.name)+'</h3><small>'+p.start+' – '+p.end+' · '+pct(p)+'%</small></div>'+(complete(p)?'<img class="badge" src="'+BADGE+'" alt="Complete" onerror="this.hidden=true">':'')+'</div><div class="track"><div class="fill" style="width:'+pct(p)+'%"></div></div></summary>'+p.topics.map(t=>'<section class="topic"><h3>'+esc(t.name)+'</h3>'+t.tasks.map(taskHTML).join('')+'<h4>Resources</h4>'+linkList(t)+btn('Add link','addlink',t.id,'smallbtn')+'</section>').join('')+'<section class="topic"><h3>Project gate</h3><p>'+esc(p.gate)+'</p><label><input type="checkbox" data-gate="'+p.id+'" '+(gate(p)?'checked':'')+'> Done when test passed</label><div class="fields">'+['github','demo'].map(f=>field(f==='github'?'GitHub link':'Demo link','<input type="url" data-gatefield="'+p.id+'|'+f+'" value="'+esc(state.gates[p.id]?.[f]||'')+'" placeholder="https://">')).join('')+'</div></section></details>').join('');}
+function svg(body,viewbox){return '<svg class="chart" role="img" viewBox="'+viewbox+'" xmlns="http://www.w3.org/2000/svg">'+body+'</svg>'}
+function progress(){let n=allCount(),N=tasks.length,ratio=n/N,circ=2*Math.PI*65;
+let donut=svg('<circle cx="90" cy="90" r="65" fill="none" stroke="var(--line)" stroke-width="18"/><circle cx="90" cy="90" r="65" fill="none" stroke="var(--accent)" stroke-width="18" stroke-dasharray="'+(circ*ratio)+' '+circ+'" transform="rotate(-90 90 90)"/><text x="90" y="87" text-anchor="middle" fill="var(--text)" font-size="24">'+Math.round(ratio*100)+'%</text><text x="90" y="105" text-anchor="middle" fill="var(--muted)" font-size="11">tasks done</text>','0 0 180 180');
+let start=phases[0].start,end=phases[5].end,span=diff(end,start),current=Math.min(span,Math.max(-1,diff(today(),start))),x=d=>40+diff(d,start)/span*540,y=v=>180-v/N*150;
+let pts=[start,...phases.map(p=>p.end)].map(d=>x(d)+','+y(planned(d))).join(' ');
+let recorded=Object.values(state.checks).filter(Boolean);let dates=[...new Set(tasks.map(t=>state.checks[t.id]?.date).filter(Boolean))].sort();let actual=0,ap=['40,180'];dates.forEach(d=>{actual+=tasks.filter(t=>state.checks[t.id]?.date===d).length;if(d>=start&&d<=end)ap.push(x(d)+','+y(actual))});if(current>=0)ap.push((40+current/span*540)+','+y(actual));
+let line=svg('<path d="M40 20 V180 H580" fill="none" stroke="var(--line)"/><polyline points="'+pts+'" fill="none" stroke="#a790ff" stroke-width="3"/><polyline points="'+ap.join(' ')+'" fill="none" stroke="var(--accent)" stroke-width="3"/><text x="40" y="202" fill="var(--muted)" font-size="12">Dec 28</text><text x="580" y="202" text-anchor="end" fill="var(--muted)" font-size="12">Jul 31</text><text x="32" y="32" text-anchor="end" fill="var(--muted)" font-size="12">'+N+'</text>','0 0 600 215');
+return '<h2>Progress</h2><div class="grid"><div class="card"><h3>Done vs remaining</h3>'+donut+'<p>'+n+' done · '+(N-n)+' remaining</p></div><div class="card"><h3>By phase</h3>'+phases.map(p=>'<div style="--phase:'+p.color+'"><div class="row between"><small>'+esc(p.name)+'</small><b>'+pct(p)+'%</b></div><div class="track"><div class="fill" style="width:'+pct(p)+'%"></div></div></div>').join('')+'</div></div><div class="card"><h3>Planned vs actual tasks</h3>'+line+'<small style="color:#a790ff">● Planned</small> · <small style="color:var(--accent)">● Actual</small><p class="muted">Actual reflects current checked tasks and their completion dates.</p></div>'+heatmap();}
+function streak(){let days=new Set(state.logs.filter(l=>Number(l.hours)>0).map(l=>l.date));let qualifies=d=>state.logs.filter(l=>l.date===d).reduce((a,l)=>a+Number(l.hours),0)>=0.5;let d=today(),n=0;if(!qualifies(d))d=add(d,-1);while(qualifies(d)){n++;d=add(d,-1)}return n}
+function heatmap(){let first=month+'-01',d=parse(first),offset=(d.getDay()+6)%7,next=new Date(d.getFullYear(),d.getMonth()+1,1,12),end=diff(dateStr(next),first),cells=Array(offset).fill('<span></span>');for(let i=0;i<end;i++){let day=add(first,i),h=state.logs.filter(l=>l.date===day).reduce((a,l)=>a+Number(l.hours),0);cells.push('<div class="day '+(h>=0.5?'on':'')+'" title="'+day+' · '+h.toFixed(2)+' h">'+(i+1)+'</div>')}return '<div class="card"><div class="row between"><h3>Study calendar · '+esc(month)+'</h3><div class="row">'+btn('‹','prevmonth')+btn('›','nextmonth')+'</div></div><div class="heat">'+['M','T','W','T','F','S','S'].map(x=>'<small style="text-align:center">'+x+'</small>').join('')+cells.join('')+'</div><small>Green days have at least 30 minutes logged.</small></div>'}
+function logView(){return '<h2>Study log</h2><div class="grid">'+hoursCard()+'<div class="card"><h3>Study timer</h3>'+field('Topic','<select id="timerTopic">'+options()+'</select>')+'<p class="stat" id="timerDisplay">00:00:00</p>'+(state.timer?'<p>Studying '+esc(topicName(state.timer.topic))+'</p>'+btn('Stop and log','stoptimer','','primary'):'<div style="margin-top:10px">'+btn('Start timer','starttimer','','primary')+'</div>')+'</div></div><div class="card"><h3>Manual entry</h3><form id="logForm" class="stack"><div class="fields">'+field('Topic','<select name="topic">'+options()+'</select>')+field('Date','<input name="date" type="date" value="'+today()+'" required>')+field('Hours','<input name="hours" type="number" min="0.01" max="24" step="0.01" required>')+'</div><button class="primary">Save entry</button></form></div><div class="card"><h3>Log history</h3>'+(state.logs.length?[...state.logs].sort((a,b)=>b.date.localeCompare(a.date)).map(l=>'<div class="resource"><span style="flex:1">'+esc(l.date)+' · '+esc(topicName(l.topic))+' · '+Number(l.hours).toFixed(2)+' h</span>'+btn('Delete','deletelog',l.id,'smallbtn danger')+'</div>').join(''):'No entries yet.')+'</div>'+heatmap()}
+function updateTimer(){let el=$('#timerDisplay');if(!el||!state.timer)return;let s=Math.max(0,Math.floor((Date.now()-state.timer.start)/1000));el.textContent=[Math.floor(s/3600),Math.floor(s/60)%60,s%60].map(n=>String(n).padStart(2,'0')).join(':')}
+setInterval(updateTimer,1000);
+function revisionDue(){let due=topics.flatMap(t=>(state.revisions[t.id]||[]).filter(r=>!r.done&&r.date<=today()).map(r=>({t,r})));return '<div class="card"><h3>Revision due</h3>'+(due.length?due.map(({t,r})=>'<div class="resource"><span style="flex:1">'+esc(t.name)+' · '+r.date+'</span>'+btn('Mark revised','revise',t.id+'|'+r.interval,'smallbtn')+'</div>').join(''):'No revisions due.')+'</div>'}
+function notesView(){return '<h2>Notes & revision</h2>'+revisionDue()+topics.map(t=>'<details class="card"><summary><b>'+esc(t.name)+'</b> <small>'+(topicDone(t)?'· completed':'')+'</small></summary><div class="stack" style="margin-top:10px">'+['learned','confused'].map(k=>field(k==='learned'?'What I learned':'What confused me','<textarea data-note="'+t.id+'|'+k+'">'+esc(state.notes[t.id]?.[k]||'')+'</textarea>')).join('')+((state.revisions[t.id]||[]).map(r=>'<small>'+r.interval+'-day revision · '+r.date+(r.done?' · done':'')+'</small>').join(''))+'</div></details>').join('')}
+function reviewView(){return '<h2>Weekly review</h2><div class="card"><h3>Review week of '+weekStart()+'</h3><form id="reviewForm" class="stack">'+['What I built','What broke','What is next'].map((s,i)=>field(s,'<textarea name="r'+i+'" required></textarea>')).join('')+'<button class="primary">Save review</button></form></div><div class="card"><h3>History</h3>'+(state.reviews.length?[...state.reviews].reverse().map(r=>'<section><b>'+esc(r.date)+'</b>'+['built','broke','next'].map(k=>'<p><small>'+k+'</small><br>'+esc(r[k])+'</p>').join('')+'<hr></section>').join(''):'No reviews yet.')+'</div>'}
+function exportReminder(){return !state.exportDate||diff(today(),state.exportDate)>7?'<div class="notice">Keep a backup of your progress. '+btn('Export JSON','export')+'</div>':''}
+function dataView(){return '<h2>Data</h2>'+exportReminder()+'<div class="card stack"><p>Export all progress, notes, links and logs as JSON. Import replaces the current data after confirmation.</p>'+btn('Export JSON','export','','primary')+'<label>Import JSON <input type="file" id="importFile" accept=".json,application/json"></label><small>Last export: '+esc(state.exportDate||'Never')+'</small><hr>'+btn('Reset all data','reset','','danger')+'</div>'}
+function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,9)}
+function validURL(s){try{return ['https:','http:'].includes(new URL(s).protocol)}catch(e){return false}}
+function changeCheck(id,value){let t=topics.find(t=>t.tasks.some(k=>k.id===id));if(!t)return;let was=topicDone(t);if(value)state.checks[id]={date:today()};else delete state.checks[id];if(!was&&topicDone(t)&&!state.revisions[t.id])state.revisions[t.id]=[3,10,30].map(n=>({interval:n,date:add(today(),n),done:false}));if(was&&!topicDone(t))delete state.revisions[t.id]}
+function getLinks(t){return state.links[t.id]??t.links.map(([type,url],i)=>({id:'base'+i,type,url}))}
+function linkEditor(tid,lid){let t=topics.find(t=>t.id===tid);if(!t)return;let l=lid?getLinks(t).find(l=>l.id===lid):null;let dialog=document.createElement('dialog');dialog.innerHTML='<form class="stack" method="dialog"><h3>'+(l?'Edit':'Add')+' resource</h3>'+field('Type','<select name="type">'+['Video','Course','Docs'].map(k=>'<option '+(l?.type===k?'selected':'')+'>'+k+'</option>').join('')+'</select>')+field('URL','<input name="url" type="url" required value="'+esc(l?.url||'')+'">')+'<div class="row"><button value="save" class="primary">Save</button><button value="cancel" formnovalidate>Cancel</button></div></form>';document.body.append(dialog);dialog.addEventListener('close',()=>{dialog.remove()});dialog.querySelector('form').addEventListener('submit',e=>{if(e.submitter?.value!=='save')return;let f=new FormData(e.target),url=String(f.get('url'));if(!validURL(url)){e.preventDefault();alert('Enter an HTTP or HTTPS URL.');return}let list=[...getLinks(t)],item={id:l?.id||uid(),type:f.get('type'),url};if(l)list=list.map(x=>x.id===lid?item:x);else list.push(item);state.links[tid]=list;save();render()});dialog.showModal()}
+document.addEventListener('click',e=>{let b=e.target.closest('[data-act]');if(!b)return;let a=b.dataset.act,id=b.dataset.id;
+if(a==='view'){view=id;render();window.scrollTo(0,0);return}
+if(a==='prevmonth'||a==='nextmonth'){let d=parse(month+'-01');d.setMonth(d.getMonth()+(a==='nextmonth'?1:-1));month=dateStr(d).slice(0,7);render();return}
+if(a==='addlink'){linkEditor(id);return}
+if(a==='editlink'){linkEditor(...id.split('|'));return}
+if(a==='removelink'){if(!confirm('Remove this resource link?'))return;let [tid,lid]=id.split('|'),t=topics.find(t=>t.id===tid);state.links[tid]=getLinks(t).filter(l=>l.id!==lid)}
+if(a==='starttimer'){state.timer={start:Date.now(),topic:$('#timerTopic').value}}
+if(a==='stoptimer'&&state.timer){let h=Math.max(1/3600,(Date.now()-state.timer.start)/3600000);state.logs.push({id:uid(),topic:state.timer.topic,date:dateStr(new Date(state.timer.start)),hours:h});state.timer=null}
+if(a==='deletelog'){if(!confirm('Delete this log entry?'))return;state.logs=state.logs.filter(l=>l.id!==id)}
+if(a==='revise'){let [tid,n]=id.split('|');let r=state.revisions[tid]?.find(r=>r.interval===Number(n));if(r)r.done=true}
+if(a==='reset'){if(!confirm('Permanently reset all study data? Export a backup first if needed.'))return;state=fresh()}
+if(a==='export'){let data={...state,exportDate:today()},blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),link=document.createElement('a');link.href=url;link.download='study-roadmap-'+today()+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);state.exportDate=today()}
+save();render()});
+$('#theme').addEventListener('click',()=>{state.theme=state.theme==='dark'?'light':'dark';save();render()});
+document.addEventListener('toggle',e=>{let el=e.target;if(el.matches('details[data-phase]')){if(el.open)openPhases.add(el.dataset.phase);else openPhases.delete(el.dataset.phase)}},true);
+document.addEventListener('change',async e=>{let el=e.target;if(el.dataset.check){changeCheck(el.dataset.check,el.checked);save();render()}
+if(el.dataset.gate){state.gates[el.dataset.gate]={...state.gates[el.dataset.gate],checked:el.checked};save();render()}
+if(el.dataset.gatefield){let [id,k]=el.dataset.gatefield.split('|');state.gates[id]={...state.gates[id],[k]:el.value};save()}
+if(el.id==='importFile'&&el.files[0]){try{let data=JSON.parse(await el.files[0].text());if(!data||typeof data!=='object'||!data.checks||!Array.isArray(data.logs)||typeof data.checks!=='object')throw Error('Invalid backup');if(!confirm('Replace all current study data with this backup?')){el.value='';return}state={...fresh(),...data};save();render()}catch(err){alert('Could not import this backup: '+err.message);el.value=''}}});
+document.addEventListener('input',e=>{let el=e.target;if(el.dataset.note){let [id,k]=el.dataset.note.split('|');state.notes[id]={...state.notes[id],[k]:el.value};save()}});
+document.addEventListener('submit',e=>{let f=e.target;if(!['logForm','reviewForm'].includes(f.id))return;e.preventDefault();let v=new FormData(f);if(f.id==='logForm'){let hours=Number(v.get('hours'));if(hours>0&&hours<=24)state.logs.push({id:uid(),topic:v.get('topic'),date:v.get('date'),hours})}else{state.reviews.push({date:today(),built:v.get('r0'),broke:v.get('r1'),next:v.get('r2')})}save();render()});
+render();
+</script>
+<script>
+'use strict';
+(()=>{
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const hoursTotal=()=>state.logs.reduce((a,l)=>a+Number(l.hours),0);
+const gatesDone=()=>phases.filter(complete).length;
+// XP is worked out from your saved data, so unticking a task removes it again.
+const xp=()=>allCount()*10+gatesDone()*100+Math.floor(hoursTotal()*5);
+const ranks=['Rookie','Script Writer','Builder','Backend Hand','Prompt Smith','Retriever','Agent Wrangler','Eval Master','AI Engineer'];
+const level=x=>Math.floor(Math.sqrt(x/50))+1, floorXP=l=>50*(l-1)**2;
+const rank=l=>ranks[Math.min(ranks.length-1,Math.floor((l-1)/2))];
+const medals=()=>[['🌱','First step','Tick 1 task',allCount()>=1],['⚡','Warmed up','Tick 10 tasks',allCount()>=10],['🔥','On fire','7-day streak',streak()>=7],['⏱️','Deep worker','Log 50 hours',hoursTotal()>=50],['📝','Reflective','4 weekly reviews',state.reviews.length>=4],['🐍','Pythonista','Finish phase 1',complete(phases[0])],['🤖','Agent builder','Finish phase 4',complete(phases[3])],['🏔️','Summit','Finish all phases',gatesDone()===6]];
+function hero(){const x=xp(),l=level(x),p=(x-floorXP(l))/(floorXP(l+1)-floorXP(l))*100,s=streak();
+return '<div class="card hero"><div class="orb" style="--p:'+p+'">'+l+'</div><div><h3>'+rank(l)+' · Level '+l+'</h3><div class="track"><div class="fill" data-k="xp" style="width:'+p+'%"></div></div><small>'+x+' XP · '+(floorXP(l+1)-x)+' to next level</small></div><div style="text-align:center"><span class="flame '+(s?'':'off')+'">🔥</span><br><small>'+s+' day streak</small></div></div>'}
+function map(){const pts=[[50,215],[190,180],[320,192],[450,140],[590,150],[710,95],[850,45]],cols=phases.map(p=>p.color);
+const parts=phases.map(p=>count(p)/total(p)),climbed=parts.reduce((a,v)=>a+v,0),i=Math.min(6,Math.floor(climbed+1e-9)),f=Math.max(0,climbed-i);
+const a=pts[i],b=pts[Math.min(6,i+1)],me=[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f];
+let s='<rect width="900" height="260" fill="#0d1230"/>';for(let k=0;k<50;k++)s+='<circle cx="'+(k*197%890+5)+'" cy="'+(k*83%120+6)+'" r="1.3" fill="#fff" opacity=".5"/>';
+s+='<path d="M0 230 L160 150 L280 215 L450 110 L590 200 L710 130 L850 45 L900 90 V260 H0Z" fill="#1c2250"/><path d="M0 245 L220 205 L420 240 L640 185 L900 225 V260 H0Z" fill="#131840"/>';
+s+='<polyline points="'+pts.join(' ')+'" fill="none" stroke="#fff5" stroke-width="3" stroke-dasharray="6 8"/>';
+s+='<polyline class="path-done" points="'+[...pts.slice(0,i+1),me].join(' ')+'" fill="none" stroke="#67e8f9" stroke-width="5" stroke-linecap="round"/>';
+pts.slice(1).forEach((p,k)=>{s+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="13" fill="'+(parts[k]===1?cols[k]:'#0d1230')+'" stroke="'+cols[k]+'" stroke-width="3"/><text x="'+p[0]+'" y="'+(p[1]+33)+'" text-anchor="middle" fill="#c7d2fe" font-size="13">Phase '+(k+1)+'</text>'});
+s+='<path d="M850 45 V12" stroke="#fff" stroke-width="3"/><path d="M851 13 L884 22 L851 33Z" fill="#fbbf24"/>';
+s+='<circle class="pulse" cx="'+me[0]+'" cy="'+me[1]+'" r="11" fill="#67e8f9"/><text x="'+me[0]+'" y="'+(me[1]-10)+'" text-anchor="middle" font-size="30">🧗</text>';
+return '<div class="card"><h3>Your climb · '+allCount()+' of '+tasks.length+' tasks</h3><svg class="map" viewBox="0 0 900 260" role="img" aria-label="Progress map">'+s+'</svg></div>'}
+function badgeCard(){const m=medals();return '<div class="card"><h3>Badges · '+m.filter(x=>x[3]).length+' of '+m.length+'</h3><div class="badges">'+m.map(([i,n,d,on])=>'<div class="medal '+(on?'on':'')+'"><i>'+i+'</i><b>'+n+'</b><small>'+d+'</small></div>').join('')+'</div></div>'}
+function hoursChart(){const data=[...Array(8)].map((_,i)=>{const w=add(weekStart(),(i-7)*7);return [w.slice(5),state.logs.filter(l=>l.date>=w&&l.date<=add(w,6)).reduce((a,l)=>a+Number(l.hours),0)]});
+const max=Math.max(18,...data.map(d=>d[1])),y=v=>180-v/max*155;
+return '<div class="card"><h3>Hours per week</h3>'+svg('<line x1="10" x2="590" y1="'+y(15)+'" y2="'+y(15)+'" stroke="#fbbf24" stroke-dasharray="6 6"/><text x="590" y="'+(y(15)-6)+'" text-anchor="end" fill="#fbbf24" font-size="12">15 h goal</text>'+data.map(([w,h],i)=>'<rect class="bar" style="animation-delay:'+i*.07+'s" x="'+(25+i*72)+'" y="'+y(h)+'" width="46" height="'+Math.max(2,180-y(h))+'" rx="8" fill="'+(h>=15?'#50d6a0':'#818cf8')+'"/><text x="'+(48+i*72)+'" y="198" text-anchor="middle" fill="var(--muted)" font-size="11">'+w+'</text><text x="'+(48+i*72)+'" y="'+(y(h)-5)+'" text-anchor="middle" fill="var(--text)" font-size="11">'+(h?h.toFixed(1):'')+'</text>').join(''),'0 0 600 205')+'</div>'}
+
+const ICON=[[/function|variable/i,'🧩'],[/conditional/i,'🔀'],[/loop/i,'🔁'],[/exception/i,'🚧'],[/librar/i,'📚'],[/test|eval/i,'🧪'],[/file/i,'📂'],[/regular/i,'🔍'],[/object/i,'🏗️'],[/shell/i,'💻'],[/commit/i,'💾'],[/branch/i,'🌿'],[/push|deploy/i,'🚀'],[/review the|course material/i,'📖'],[/practice|build/i,'🛠️'],[/summar|record|readme|report/i,'📝'],[/design/i,'🎨'],[/video/i,'🎬'],[/chunk/i,'✂️'],[/retrieve/i,'🧲'],[/citation/i,'🔖'],[/project/i,'🏆']];
+function tiles(){
+ const next=tasks.find(t=>!done(t));
+ $('#app').querySelectorAll('label.task').forEach(el=>{
+  const id=el.querySelector('input').dataset.check,t=tasks.find(k=>k.id===id),p=phases.find(p=>p.topics.some(x=>x.tasks.includes(t)));
+  let grid=el.previousElementSibling;if(!grid||!grid.classList.contains('tiles')){grid=document.createElement('div');grid.className='tiles';el.before(grid)}
+  const from=el.querySelector('small')?.textContent.replace(/^·\s*/,'')||'',isNext=t===next,ok=done(t);
+  const card=document.createElement('div');card.className='tile'+(ok?' done':isNext?' next':'');card.style.setProperty('--c',p.color);
+  card.innerHTML='<span class="ico" aria-hidden="true">'+(ICON.find(([r])=>r.test(t.name))?.[1]||'🎯')+'</span><span class="name">'+esc(t.name)+'</span><small>'+esc(from||(isNext?'▶ Up next':''))+'</small><span class="acts"><button type="button" class="mat">📚 Material</button><button type="button" class="go" aria-pressed="'+ok+'">'+(ok?'✓ Completed':'Complete')+'</button></span>';
+  card.querySelector('.mat').onclick=()=>material(id);
+  card.querySelector('.go').onclick=e=>{const was=done(t);if(was&&!confirm('Mark "'+t.name+'" as not completed?'))return;const r=e.currentTarget.getBoundingClientRect();origin={x:r.x+r.width/2,y:r.y};changeCheck(id,!was);save();render()};
+  el.remove();
+  grid.append(card);
+ });
+ $('#app').querySelectorAll('section.topic h4, section.topic .resource, [data-act="addlink"]').forEach(el=>el.remove());
+}
+const CS='https://cs50.harvard.edu/python/',GIT='https://git-scm.com/book/en/v2/';
+const L=(type,url,title)=>({id:url,type,url,title});
+const SPECIFIC={};
+['Functions and variables','Conditionals','Loops','Exceptions','Libraries','Unit tests','File I/O','Regular expressions','Object-oriented programming'].forEach((n,i)=>SPECIFIC['p1t1k'+(i+1)]=[L('Course',CS+'weeks/'+i+'/','CS50P week '+i+': '+n)]);
+SPECIFIC.p1t1k10=[L('Course',CS+'project/','CS50P final project')];
+SPECIFIC.p1t2k1=[L('Course','https://missing.csail.mit.edu/2026/course-shell/','Missing Semester: the shell')];
+SPECIFIC.p1t2k2=[L('Docs',GIT+'Git-Basics-Recording-Changes-to-the-Repository','Pro Git: recording changes')];
+SPECIFIC.p1t2k3=[L('Docs',GIT+'Git-Branching-Basic-Branching-and-Merging','Pro Git: branching and merging')];
+SPECIFIC.p1t2k4=[L('Docs',GIT+'GitHub-Contributing-to-a-Project','Pro Git: working with GitHub')];
+const EXTRA={
+ p2t6:[L('Docs','https://docs.pytest.org/en/stable/getting-started.html','pytest: get started'),L('Docs','https://docs.python.org/3/howto/logging.html','Python logging how-to'),L('Docs','https://docs.python.org/3/tutorial/errors.html','Python errors and exceptions')],
+ p3t5:[L('Docs','https://github.com/pgvector/pgvector','pgvector'),L('Docs','https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents','Context engineering')],
+ p5t3:[L('Docs','https://genai.owasp.org/llmrisk2023-24/llm01-24-prompt-injection/','OWASP: prompt injection')],
+ p5t4:[L('Docs','https://langfuse.com/docs','Langfuse: tracing and cost')],
+ p6t1:[L('Docs','https://www.anthropic.com/engineering/building-effective-agents','Building effective agents'),L('Docs','https://deepeval.com','DeepEval'),L('Docs','https://docs.docker.com/get-started/','Docker: get started')]};
+function mats(id){if(state.links[id])return state.links[id];const t=topics.find(t=>t.tasks.some(k=>k.id===id)),own=getLinks(t);
+ if(SPECIFIC[id])return [...SPECIFIC[id],...own.filter(l=>!/^base/.test(l.id))];
+ return [...own,...(state.links[t.id]?[]:EXTRA[t.id]||[])]}
+function material(id){const task=tasks.find(k=>k.id===id),d=document.createElement('dialog');d.className='materials';
+ const hint=/^Review the/.test(task.name)?'Read or watch, then explain it in your own words.':/practice/.test(task.name)?'Build something tiny with it, without copying.':/^Summarize|in notes/.test(task.name)?'Write 3 to 5 lines in Notes & revision.':'';
+ let editing=null;
+ function draw(){const list=mats(id),cur=list.find(l=>l.id===editing);
+  d.innerHTML='<div class="row between"><h3>📚 '+esc(task.name)+'</h3><button type="button" data-x="close" aria-label="Close">✕</button></div>'+(hint?'<p class="muted">'+hint+'</p>':'')+
+  (list.length?list.map((l,i)=>'<div class="mrow"><a href="'+esc(l.url)+'" target="_blank" rel="noopener noreferrer"><span class="mico">'+(l.type==='Video'?'▶':l.type==='Course'?'🎓':'📄')+'</span><span><b>'+esc(l.title||new URL(l.url).hostname.replace('www.','')+(l.type==='Video'?' video '+(i+1):''))+'</b><small>'+esc(l.type)+' · opens in a new tab</small></span></a><button type="button" data-x="edit" data-i="'+i+'" aria-label="Edit link">✎</button><button type="button" data-x="del" data-i="'+i+'" aria-label="Remove link">🗑</button></div>').join(''):'<p class="muted">No material yet. Add a link below.</p>')+
+  '<details '+(cur?'open':'')+'><summary>'+(cur?'Edit link':'+ Add your own link')+'</summary><form class="stack"><select name="type" aria-label="Type">'+['Video','Course','Docs'].map(k=>'<option '+(cur?.type===k?'selected':'')+'>'+k+'</option>').join('')+'</select><input name="url" type="url" required placeholder="https://" aria-label="URL" value="'+esc(cur?.url||'')+'"><button class="primary">Save link</button></form></details>';
+  d.querySelector('form').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),url=String(f.get('url'));if(!validURL(url)){alert('Enter an HTTP or HTTPS URL.');return}
+   const item={id:cur?.id||uid(),type:f.get('type'),url,title:cur&&cur.url===url?cur.title:''};state.links[id]=cur?mats(id).map(l=>l.id===cur.id?item:l):[...mats(id),item];editing=null;save();draw()};}
+ d.onclick=e=>{if(e.target===d){d.close();return}const b=e.target.closest('[data-x]');if(!b)return;const x=b.dataset.x,l=mats(id)[b.dataset.i];
+  if(x==='close')d.close();if(x==='edit'){editing=l.id;draw()}if(x==='del'&&confirm('Remove this link?')){state.links[id]=mats(id).filter(k=>k.id!==l.id);save();draw()}};
+ d.onclose=()=>d.remove();draw();document.body.append(d);d.showModal()}
+const widths={};let lastView=null,lastXP=xp(),lastDone=new Set(medals().filter(m=>m[3]).map(m=>m[1])),origin=null;
+const base=render;
+render=function(){
+ base();
+ const app=$('#app'),changed=view!==lastView;lastView=view;
+ const h2=app.querySelector('h2');
+ if(view==='Today'){app.querySelector('.grid').insertAdjacentHTML('beforebegin',hero());app.querySelector('.grid').insertAdjacentHTML('afterend',map())}
+ if(view==='Progress'){h2.insertAdjacentHTML('afterend',hero()+map());app.insertAdjacentHTML('beforeend',hoursChart()+badgeCard())}
+ tiles();
+ app.classList.remove('enter');if(changed){void app.offsetWidth;app.classList.add('enter')}
+ app.querySelectorAll('.fill').forEach((el,i)=>{const k=view+(el.dataset.k||i),to=el.style.width,from=changed?'0%':widths[k]??to;widths[k]=to;
+  if(!still&&from!==to){el.style.transition='none';el.style.width=from;void el.offsetWidth;el.style.transition='';el.style.width=to}});
+ if(changed&&!still)app.querySelectorAll('.stat:not(#timerDisplay)').forEach(el=>{const m=el.textContent.match(/^([\d.]+)(.*)$/);if(!m||!+m[1])return;const end=+m[1],dec=m[1].includes('.')?1:0,t0=performance.now(),full=el.textContent;
+  const step=t=>{const q=Math.min(1,(t-t0)/800);el.textContent=q<1?(end*q).toFixed(dec)+m[2]:full;if(q<1)requestAnimationFrame(step)};requestAnimationFrame(step)});
+ celebrate();
+};
+function toast(text,delay=0){setTimeout(()=>{const d=document.createElement('div');d.className='toast';d.textContent=text;d.setAttribute('role','status');document.querySelectorAll('.toast').forEach(o=>o.style.marginBottom='62px');document.body.append(d);setTimeout(()=>d.remove(),2800)},delay)}
+function confetti(x,y,n){if(still)return;const c=document.createElement('canvas');c.id='confetti';c.width=innerWidth;c.height=innerHeight;document.body.append(c);const g=c.getContext('2d'),cols=['#22d3ee','#a78bfa','#f472b6','#fbbf24','#50d6a0'];
+ const ps=[...Array(n)].map(()=>({x,y,vx:(Math.random()-.5)*13,vy:-Math.random()*11-3,c:cols[Math.random()*5|0],r:Math.random()*6}));let f=0;
+ (function loop(){g.clearRect(0,0,c.width,c.height);ps.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.35;p.r+=.2;g.save();g.translate(p.x,p.y);g.rotate(p.r);g.fillStyle=p.c;g.fillRect(-4,-3,9,6);g.restore()});if(++f<90)requestAnimationFrame(loop);else c.remove()})()}
+function celebrate(){const x=xp(),gain=x-lastXP,now=medals().filter(m=>m[3]),fresh_=now.filter(m=>!lastDone.has(m[1]));
+ if(gain>0){const up=level(x)>level(lastXP);toast('+'+gain+' XP');if(up)toast('Level up: '+rank(level(x))+', level '+level(x),400);fresh_.forEach((m,i)=>toast(m[0]+' Badge unlocked: '+m[1],800+i*400));
+  const p=origin||{x:innerWidth/2,y:innerHeight/3};confetti(p.x,p.y,up||fresh_.length?180:50)}
+ lastXP=x;lastDone=new Set(now.map(m=>m[1]));origin=null}
+document.addEventListener('change',e=>{if(e.target.matches('input[type=checkbox]')){const r=e.target.getBoundingClientRect();origin={x:r.x+10,y:r.y+10}}},true);
+render();
+})();
+</script>
+</body>
+</html>
