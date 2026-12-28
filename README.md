@@ -2,18 +2,20 @@
 
 ![Study Roadmap banner](banner.svg)
 
-A personal, offline-first study tracker for a seven-month AI engineering curriculum. Built with HTML, CSS and vanilla JavaScript, it runs directly in a browser without a server, installation or build step.
+A personal, offline-first study tracker for a self-paced AI engineering curriculum. Built with HTML, CSS and vanilla JavaScript, it runs directly in a browser without a server, installation or build step.
 
 ## Roadmap
 
-| Phase | Dates | Focus |
+| Phase | Suggested duration | Focus |
 | --- | --- | --- |
-| 1 | 28 Dec 2026 – 31 Jan 2027 | Python, Git and terminal |
-| 2 | 1 Feb – 28 Feb 2027 | Backend foundations |
-| 3 | 1 Mar – 31 Mar 2027 | LLMs and RAG |
-| 4 | 1 Apr – 31 May 2027 | Agents |
-| 5 | 1 Jun – 30 Jun 2027 | Production quality |
-| 6 | 1 Jul – 31 Jul 2027 | Flagship research assistant |
+| 1 | 5 weeks | Python, Git and terminal |
+| 2 | 4 weeks | Backend foundations |
+| 3 | 4 weeks | LLMs and RAG |
+| 4 | 9 weeks | Agents |
+| 5 | 4 weeks | Production quality |
+| 6 | 5 weeks | Flagship research assistant |
+
+Choose your own start date in **Today** or **Data** to personalize the schedule. You can change it later without losing progress. Phase durations are suggested pacing.
 
 The study goal is **15 hours per week**. Each phase includes a project completion gate.
 
